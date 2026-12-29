@@ -1,0 +1,11 @@
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+
+# File dan folder statis (termasuk halaman hasil prerender) dilayani langsung.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Rute lain diarahkan ke aplikasi React melalui front controller PHP.
+RewriteRule ^ index.php [L]

@@ -1,0 +1,38 @@
+{
+  "name": "website-rsas-v2",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Salinan Vite + React dari situs PHP RSAU Prof. dr. Abdulrachman Saleh",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build && bun scripts/prerender.mjs",
+    "package:shared-hosting": "npm run build && node scripts/package-shared-hosting.mjs",
+    "preview": "vite preview",
+    "content:export": "node scripts/export-content.mjs http://127.0.0.1:8099",
+    "content:audit": "node scripts/audit-assets.mjs",
+    "images:optimize": "python scripts/optimize_images.py",
+    "images:check": "bun scripts/check-images.mjs",
+    "i18n:check": "bun scripts/check-i18n.mjs",
+    "ui:check": "bun scripts/check-ui.mjs",
+    "prerender": "bun scripts/prerender.mjs",
+    "test": "node --test tests/unit.test.mjs tests/critical.test.mjs",
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:schema": "node scripts/apply-neon-schema.mjs",
+    "test:all": "node --test tests/unit.test.mjs tests/critical.test.mjs && node scripts/apply-neon-schema.mjs"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.6",
+    "@neon/env": "^2.1.9",
+    "@neondatabase/serverless": "^1.2.1",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "linkedom": "^0.18.15",
+    "vite": "^5.4.1"
+  }
+}

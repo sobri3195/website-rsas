@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+Disallow: /masuk
+Disallow: /lupa-sandi
+Disallow: /atur-ulang-sandi
+Disallow: /ikp
+Disallow: /kepuasan
+Disallow: /sigat
+Disallow: /manajerial
+Disallow: /cari
+Disallow: /api/
+
+Sitemap: https://rsau-abdulrachman.id/sitemap.xml

@@ -1,0 +1,1174 @@
+{
+"/assets/img/area-nurse-station.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/area-nurse-station-480.webp",
+"avif": "/assets/img/opt/area-nurse-station-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/area-nurse-station-800.webp",
+"avif": "/assets/img/opt/area-nurse-station-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/area-nurse-station-1200.webp",
+"avif": "/assets/img/opt/area-nurse-station-1200.avif"
+}
+]
+},
+"/assets/img/area-resepsionis.jpg": {
+"width": 1280,
+"height": 960,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 360,
+"webp": "/assets/img/opt/area-resepsionis-480.webp",
+"avif": "/assets/img/opt/area-resepsionis-480.avif"
+},
+{
+"w": 800,
+"h": 600,
+"webp": "/assets/img/opt/area-resepsionis-800.webp",
+"avif": "/assets/img/opt/area-resepsionis-800.avif"
+},
+{
+"w": 1200,
+"h": 900,
+"webp": "/assets/img/opt/area-resepsionis-1200.webp",
+"avif": "/assets/img/opt/area-resepsionis-1200.avif"
+}
+]
+},
+"/assets/img/area-tunggu-1.jpg": {
+"width": 1280,
+"height": 960,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 360,
+"webp": "/assets/img/opt/area-tunggu-1-480.webp",
+"avif": "/assets/img/opt/area-tunggu-1-480.avif"
+},
+{
+"w": 800,
+"h": 600,
+"webp": "/assets/img/opt/area-tunggu-1-800.webp",
+"avif": "/assets/img/opt/area-tunggu-1-800.avif"
+},
+{
+"w": 1200,
+"h": 900,
+"webp": "/assets/img/opt/area-tunggu-1-1200.webp",
+"avif": "/assets/img/opt/area-tunggu-1-1200.avif"
+}
+]
+},
+"/assets/img/dr-ary-eko-arjuananto-sp-pd.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-ary-eko-arjuananto-sp-pd-480.webp",
+"avif": "/assets/img/opt/dr-ary-eko-arjuananto-sp-pd-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-ary-eko-arjuananto-sp-pd-800.webp",
+"avif": "/assets/img/opt/dr-ary-eko-arjuananto-sp-pd-800.avif"
+}
+]
+},
+"/assets/img/dr-dian-mulyawarman-sp-m.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-dian-mulyawarman-sp-m-480.webp",
+"avif": "/assets/img/opt/dr-dian-mulyawarman-sp-m-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-dian-mulyawarman-sp-m-800.webp",
+"avif": "/assets/img/opt/dr-dian-mulyawarman-sp-m-800.avif"
+}
+]
+},
+"/assets/img/dr-hambrah-sri-atradewi.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-hambrah-sri-atradewi-480.webp",
+"avif": "/assets/img/opt/dr-hambrah-sri-atradewi-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-hambrah-sri-atradewi-800.webp",
+"avif": "/assets/img/opt/dr-hambrah-sri-atradewi-800.avif"
+}
+]
+},
+"/assets/img/dr-i-wayan-sumandyasa-sp-og.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-i-wayan-sumandyasa-sp-og-480.webp",
+"avif": "/assets/img/opt/dr-i-wayan-sumandyasa-sp-og-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-i-wayan-sumandyasa-sp-og-800.webp",
+"avif": "/assets/img/opt/dr-i-wayan-sumandyasa-sp-og-800.avif"
+}
+]
+},
+"/assets/img/dr-indarto.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-indarto-480.webp",
+"avif": "/assets/img/opt/dr-indarto-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-indarto-800.webp",
+"avif": "/assets/img/opt/dr-indarto-800.avif"
+}
+]
+},
+"/assets/img/dr-muslim-thaher-sp-pd.webp": {
+"width": 800,
+"height": 1255,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 753,
+"webp": "/assets/img/opt/dr-muslim-thaher-sp-pd-480.webp",
+"avif": "/assets/img/opt/dr-muslim-thaher-sp-pd-480.avif"
+},
+{
+"w": 800,
+"h": 1255,
+"webp": "/assets/img/opt/dr-muslim-thaher-sp-pd-800.webp",
+"avif": "/assets/img/opt/dr-muslim-thaher-sp-pd-800.avif"
+}
+]
+},
+"/assets/img/fasilitas-area-pelayanan.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-area-pelayanan-480.webp",
+"avif": "/assets/img/opt/fasilitas-area-pelayanan-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-area-pelayanan-800.webp",
+"avif": "/assets/img/opt/fasilitas-area-pelayanan-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-area-pelayanan-1200.webp",
+"avif": "/assets/img/opt/fasilitas-area-pelayanan-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-brankar.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-brankar-480.webp",
+"avif": "/assets/img/opt/fasilitas-brankar-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-brankar-800.webp",
+"avif": "/assets/img/opt/fasilitas-brankar-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-brankar-1200.webp",
+"avif": "/assets/img/opt/fasilitas-brankar-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-ct-scan.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-ct-scan-480.webp",
+"avif": "/assets/img/opt/fasilitas-ct-scan-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-ct-scan-800.webp",
+"avif": "/assets/img/opt/fasilitas-ct-scan-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-ct-scan-1200.webp",
+"avif": "/assets/img/opt/fasilitas-ct-scan-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-igd.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-igd-480.webp",
+"avif": "/assets/img/opt/fasilitas-igd-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-igd-800.webp",
+"avif": "/assets/img/opt/fasilitas-igd-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-igd-1200.webp",
+"avif": "/assets/img/opt/fasilitas-igd-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-inkubator.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-inkubator-480.webp",
+"avif": "/assets/img/opt/fasilitas-inkubator-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-inkubator-800.webp",
+"avif": "/assets/img/opt/fasilitas-inkubator-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-inkubator-1200.webp",
+"avif": "/assets/img/opt/fasilitas-inkubator-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-kamar-mandi.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-kamar-mandi-480.webp",
+"avif": "/assets/img/opt/fasilitas-kamar-mandi-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-kamar-mandi-800.webp",
+"avif": "/assets/img/opt/fasilitas-kamar-mandi-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-kamar-mandi-1200.webp",
+"avif": "/assets/img/opt/fasilitas-kamar-mandi-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-koridor.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-koridor-480.webp",
+"avif": "/assets/img/opt/fasilitas-koridor-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-koridor-800.webp",
+"avif": "/assets/img/opt/fasilitas-koridor-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-koridor-1200.webp",
+"avif": "/assets/img/opt/fasilitas-koridor-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-kursi-roda.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-kursi-roda-480.webp",
+"avif": "/assets/img/opt/fasilitas-kursi-roda-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-kursi-roda-800.webp",
+"avif": "/assets/img/opt/fasilitas-kursi-roda-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-kursi-roda-1200.webp",
+"avif": "/assets/img/opt/fasilitas-kursi-roda-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-radiologi.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-radiologi-480.webp",
+"avif": "/assets/img/opt/fasilitas-radiologi-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-radiologi-800.webp",
+"avif": "/assets/img/opt/fasilitas-radiologi-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-radiologi-1200.webp",
+"avif": "/assets/img/opt/fasilitas-radiologi-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-rawat-inap.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-rawat-inap-480.webp",
+"avif": "/assets/img/opt/fasilitas-rawat-inap-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-rawat-inap-800.webp",
+"avif": "/assets/img/opt/fasilitas-rawat-inap-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-rawat-inap-1200.webp",
+"avif": "/assets/img/opt/fasilitas-rawat-inap-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-ruang-periksa.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-ruang-periksa-480.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-periksa-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-ruang-periksa-800.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-periksa-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-ruang-periksa-1200.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-periksa-1200.avif"
+}
+]
+},
+"/assets/img/fasilitas-ruang-tunggu.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/fasilitas-ruang-tunggu-480.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-tunggu-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/fasilitas-ruang-tunggu-800.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-tunggu-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/fasilitas-ruang-tunggu-1200.webp",
+"avif": "/assets/img/opt/fasilitas-ruang-tunggu-1200.avif"
+}
+]
+},
+"/assets/img/foto-dokter-cinantya-dwi-jayanti.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-480.webp",
+"avif": "/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-800.webp",
+"avif": "/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dedi-purnomo.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dedi-purnomo-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dedi-purnomo-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dedi-purnomo-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dedi-purnomo-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-ary-eko-arjuananto-sp-pd.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-hambrah-sri-atradewi.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-i-wayan-sumandyasa-sp-og.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-muslim-thaher-sp-pd.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-suhesti-sp-a.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-suhesti-sp-a-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-suhesti-sp-a-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-suhesti-sp-a-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-suhesti-sp-a-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-syahbudi-sp-m.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-widyo-pramono-sp-n.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-yongki-sp-b-et.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-800.avif"
+}
+]
+},
+"/assets/img/foto-dokter-indarto-sigit.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-indarto-sigit-480.webp",
+"avif": "/assets/img/opt/foto-dokter-indarto-sigit-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-indarto-sigit-800.webp",
+"avif": "/assets/img/opt/foto-dokter-indarto-sigit-800.avif"
+}
+]
+},
+"/assets/img/galeri-igd-02.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/galeri-igd-02-480.webp",
+"avif": "/assets/img/opt/galeri-igd-02-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/galeri-igd-02-800.webp",
+"avif": "/assets/img/opt/galeri-igd-02-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/galeri-igd-02-1200.webp",
+"avif": "/assets/img/opt/galeri-igd-02-1200.avif"
+}
+]
+},
+"/assets/img/galeri-igd-03.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/galeri-igd-03-480.webp",
+"avif": "/assets/img/opt/galeri-igd-03-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/galeri-igd-03-800.webp",
+"avif": "/assets/img/opt/galeri-igd-03-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/galeri-igd-03-1200.webp",
+"avif": "/assets/img/opt/galeri-igd-03-1200.avif"
+}
+]
+},
+"/assets/img/galeri-rawat-inap-01.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/galeri-rawat-inap-01-480.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-01-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/galeri-rawat-inap-01-800.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-01-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/galeri-rawat-inap-01-1200.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-01-1200.avif"
+}
+]
+},
+"/assets/img/galeri-rawat-inap-04.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/galeri-rawat-inap-04-480.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-04-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/galeri-rawat-inap-04-800.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-04-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/galeri-rawat-inap-04-1200.webp",
+"avif": "/assets/img/opt/galeri-rawat-inap-04-1200.avif"
+}
+]
+},
+"/assets/img/galeri-ruang-tunggu-02.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/galeri-ruang-tunggu-02-480.webp",
+"avif": "/assets/img/opt/galeri-ruang-tunggu-02-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/galeri-ruang-tunggu-02-800.webp",
+"avif": "/assets/img/opt/galeri-ruang-tunggu-02-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/galeri-ruang-tunggu-02-1200.webp",
+"avif": "/assets/img/opt/galeri-ruang-tunggu-02-1200.avif"
+}
+]
+},
+"/assets/img/gedung-fasad.webp": {
+"width": 1200,
+"height": 675,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 270,
+"webp": "/assets/img/opt/gedung-fasad-480.webp",
+"avif": "/assets/img/opt/gedung-fasad-480.avif"
+},
+{
+"w": 800,
+"h": 450,
+"webp": "/assets/img/opt/gedung-fasad-800.webp",
+"avif": "/assets/img/opt/gedung-fasad-800.avif"
+},
+{
+"w": 1200,
+"h": 675,
+"webp": "/assets/img/opt/gedung-fasad-1200.webp",
+"avif": "/assets/img/opt/gedung-fasad-1200.avif"
+}
+]
+},
+"/assets/img/gedung-hero-tanpa-teks.jpg": {
+"width": 960,
+"height": 1280,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 640,
+"webp": "/assets/img/opt/gedung-hero-tanpa-teks-jpg-480.webp",
+"avif": "/assets/img/opt/gedung-hero-tanpa-teks-jpg-480.avif"
+},
+{
+"w": 800,
+"h": 1067,
+"webp": "/assets/img/opt/gedung-hero-tanpa-teks-jpg-800.webp",
+"avif": "/assets/img/opt/gedung-hero-tanpa-teks-jpg-800.avif"
+}
+]
+},
+"/assets/img/gedung-hero-tanpa-teks.webp": {
+"width": 960,
+"height": 1280,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 640,
+"webp": "/assets/img/opt/gedung-hero-tanpa-teks-webp-480.webp",
+"avif": "/assets/img/opt/gedung-hero-tanpa-teks-webp-480.avif"
+},
+{
+"w": 800,
+"h": 1067,
+"webp": "/assets/img/opt/gedung-hero-tanpa-teks-webp-800.webp",
+"avif": "/assets/img/opt/gedung-hero-tanpa-teks-webp-800.avif"
+}
+]
+},
+"/assets/img/gedung-hero.webp": {
+"width": 1086,
+"height": 1448,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 640,
+"webp": "/assets/img/opt/gedung-hero-480.webp",
+"avif": "/assets/img/opt/gedung-hero-480.avif"
+},
+{
+"w": 800,
+"h": 1067,
+"webp": "/assets/img/opt/gedung-hero-800.webp",
+"avif": "/assets/img/opt/gedung-hero-800.avif"
+}
+]
+},
+"/assets/img/kegiatan-kunjungan-wagub-dki.jpg": {
+"width": 757,
+"height": 470,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 298,
+"webp": "/assets/img/opt/kegiatan-kunjungan-wagub-dki-480.webp",
+"avif": "/assets/img/opt/kegiatan-kunjungan-wagub-dki-480.avif"
+}
+]
+},
+"/assets/img/kegiatan-mcu-bpk-ri.jpg": {
+"width": 933,
+"height": 448,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 230,
+"webp": "/assets/img/opt/kegiatan-mcu-bpk-ri-480.webp",
+"avif": "/assets/img/opt/kegiatan-mcu-bpk-ri-480.avif"
+},
+{
+"w": 800,
+"h": 384,
+"webp": "/assets/img/opt/kegiatan-mcu-bpk-ri-800.webp",
+"avif": "/assets/img/opt/kegiatan-mcu-bpk-ri-800.avif"
+}
+]
+},
+"/assets/img/kegiatan-pelatihan-service-excellent.jpg": {
+"width": 560,
+"height": 277,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 237,
+"webp": "/assets/img/opt/kegiatan-pelatihan-service-excellent-480.webp",
+"avif": "/assets/img/opt/kegiatan-pelatihan-service-excellent-480.avif"
+}
+]
+},
+"/assets/img/kegiatan-peresmian-kasal.jpg": {
+"width": 946,
+"height": 535,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/kegiatan-peresmian-kasal-480.webp",
+"avif": "/assets/img/opt/kegiatan-peresmian-kasal-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/kegiatan-peresmian-kasal-800.webp",
+"avif": "/assets/img/opt/kegiatan-peresmian-kasal-800.avif"
+}
+]
+},
+"/assets/img/kegiatan-sosialisasi-psikologi.jpg": {
+"width": 757,
+"height": 432,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 274,
+"webp": "/assets/img/opt/kegiatan-sosialisasi-psikologi-480.webp",
+"avif": "/assets/img/opt/kegiatan-sosialisasi-psikologi-480.avif"
+}
+]
+},
+"/assets/img/kegiatan-visitasi-kapuskesau.jpg": {
+"width": 761,
+"height": 392,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 247,
+"webp": "/assets/img/opt/kegiatan-visitasi-kapuskesau-480.webp",
+"avif": "/assets/img/opt/kegiatan-visitasi-kapuskesau-480.avif"
+}
+]
+},
+"/assets/img/layanan-farmasi.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/layanan-farmasi-480.webp",
+"avif": "/assets/img/opt/layanan-farmasi-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/layanan-farmasi-800.webp",
+"avif": "/assets/img/opt/layanan-farmasi-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/layanan-farmasi-1200.webp",
+"avif": "/assets/img/opt/layanan-farmasi-1200.avif"
+}
+]
+},
+"/assets/img/layanan-kamar-operasi.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/layanan-kamar-operasi-480.webp",
+"avif": "/assets/img/opt/layanan-kamar-operasi-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/layanan-kamar-operasi-800.webp",
+"avif": "/assets/img/opt/layanan-kamar-operasi-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/layanan-kamar-operasi-1200.webp",
+"avif": "/assets/img/opt/layanan-kamar-operasi-1200.avif"
+}
+]
+},
+"/assets/img/layanan-laboratorium.jpg": {
+"width": 1200,
+"height": 677,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/layanan-laboratorium-480.webp",
+"avif": "/assets/img/opt/layanan-laboratorium-480.avif"
+},
+{
+"w": 800,
+"h": 451,
+"webp": "/assets/img/opt/layanan-laboratorium-800.webp",
+"avif": "/assets/img/opt/layanan-laboratorium-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/layanan-laboratorium-1200.webp",
+"avif": "/assets/img/opt/layanan-laboratorium-1200.avif"
+}
+]
+},
+"/assets/img/layanan-radiologi-ct-scan.jpg": {
+"width": 1600,
+"height": 903,
+"source": ".jpg",
+"variants": [
+{
+"w": 480,
+"h": 271,
+"webp": "/assets/img/opt/layanan-radiologi-ct-scan-480.webp",
+"avif": "/assets/img/opt/layanan-radiologi-ct-scan-480.avif"
+},
+{
+"w": 800,
+"h": 452,
+"webp": "/assets/img/opt/layanan-radiologi-ct-scan-800.webp",
+"avif": "/assets/img/opt/layanan-radiologi-ct-scan-800.avif"
+},
+{
+"w": 1200,
+"h": 677,
+"webp": "/assets/img/opt/layanan-radiologi-ct-scan-1200.webp",
+"avif": "/assets/img/opt/layanan-radiologi-ct-scan-1200.avif"
+}
+]
+},
+"/assets/img/logo-rsau-40.png": {
+"width": 40,
+"height": 40,
+"source": ".png",
+"variants": [
+{
+"w": 40,
+"h": 40,
+"webp": "/assets/img/opt/logo-rsau-40-40.webp",
+"avif": "/assets/img/opt/logo-rsau-40-40.avif"
+}
+]
+},
+"/assets/img/logo-rsau-64.png": {
+"width": 64,
+"height": 64,
+"source": ".png",
+"variants": [
+{
+"w": 64,
+"h": 64,
+"webp": "/assets/img/opt/logo-rsau-64-64.webp",
+"avif": "/assets/img/opt/logo-rsau-64-64.avif"
+}
+]
+},
+"/assets/img/logo-rsau-84.png": {
+"width": 84,
+"height": 84,
+"source": ".png",
+"variants": [
+{
+"w": 84,
+"h": 84,
+"webp": "/assets/img/opt/logo-rsau-84-84.webp",
+"avif": "/assets/img/opt/logo-rsau-84-84.avif"
+}
+]
+},
+"/assets/img/foto-dokter-dr-ardi-sp-jp.webp": {
+"width": 800,
+"height": 1000,
+"source": ".webp",
+"variants": [
+{
+"w": 480,
+"h": 600,
+"webp": "/assets/img/opt/foto-dokter-dr-ardi-sp-jp-480.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ardi-sp-jp-480.avif"
+},
+{
+"w": 800,
+"h": 1000,
+"webp": "/assets/img/opt/foto-dokter-dr-ardi-sp-jp-800.webp",
+"avif": "/assets/img/opt/foto-dokter-dr-ardi-sp-jp-800.avif"
+}
+]
+}
+}

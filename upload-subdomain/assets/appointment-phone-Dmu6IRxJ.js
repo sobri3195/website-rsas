@@ -1,0 +1,1 @@
+const n="rsau_ticket_phone",r=e=>String(e||"").replace(/\D/g,"");function c(e){const t=r(e);if(!(t.length<9))try{sessionStorage.setItem(n,t)}catch{}}function s(){try{return r(sessionStorage.getItem(n)||"")}catch{return""}}export{s as a,c as r};

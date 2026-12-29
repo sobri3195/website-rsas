@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RSAU Prof. dr. Abdulrachman Saleh — Rumah Sakit TNI AU Pancoran</title>
+    <meta
+      name="description"
+      content="Rumah Sakit TNI Angkatan Udara Prof. dr. Abdulrachman Saleh di Pancoran, Jakarta Selatan. IGD 24 jam, poliklinik spesialis, pendaftaran online, dan dukungan BPJS Kesehatan."
+    />
+    <meta name="theme-color" content="#f4f6fb" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/css/style.min.css" />
+
+    <!-- Tema terang sebagai default (pasien & keluarga lebih nyaman membaca),
+         tema gelap tetap tersedia lewat tombol tema. Preferensi pengguna
+         disimpan dengan kunci yang sama seperti main.js situs PHP. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rsau_theme");
+          // "dark" adalah satu-satunya nilai yang dipertahankan; nilai kosong
+          // atau rusak jatuh ke tema terang.
+          if (stored !== "dark") {
+            if (stored !== "light") localStorage.setItem("rsau_theme", "light");
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

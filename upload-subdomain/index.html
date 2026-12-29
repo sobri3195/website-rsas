@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>RSAU Prof. dr. Abdulrachman Saleh — Rumah Sakit TNI AU Pancoran</title>
+    <meta name="description" content="Rumah Sakit TNI Angkatan Udara Prof. dr. Abdulrachman Saleh di Pancoran, Jakarta Selatan. IGD 24 jam, poliklinik spesialis, pendaftaran online, dan dukungan BPJS Kesehatan.">
+    <meta name="theme-color" content="#f4f6fb" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/css/style.min.css" />
+
+    <!-- Tema terang sebagai default (pasien & keluarga lebih nyaman membaca),
+         tema gelap tetap tersedia lewat tombol tema. Preferensi pengguna
+         disimpan dengan kunci yang sama seperti main.js situs PHP. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rsau_theme");
+          // "dark" adalah satu-satunya nilai yang dipertahankan; nilai kosong
+          // atau rusak jatuh ke tema terang.
+          if (stored !== "dark") {
+            if (stored !== "light") localStorage.setItem("rsau_theme", "light");
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <script type="module" crossorigin src="/assets/index-BV0RZKqX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSa55iHg.css">
+      <link rel="canonical" href="https://rsau-abdulrachman.id/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="RSAU Prof. dr. Abdulrachman Saleh — Rumah Sakit TNI AU Pancoran">
+    <meta property="og:description" content="Rumah Sakit TNI Angkatan Udara Prof. dr. Abdulrachman Saleh di Pancoran, Jakarta Selatan. IGD 24 jam, poliklinik spesialis, pendaftaran online, dan dukungan BPJS Kesehatan.">
+    <meta property="og:url" content="https://rsau-abdulrachman.id/">
+    <meta property="og:image" content="https://rsau-abdulrachman.id/assets/img/gedung-hero-tanpa-teks.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hospital","name":"RSAU Prof. dr. Abdulrachman Saleh","alternateName":"Rumah Sakit TNI Angkatan Udara Prof. dr. Abdulrachman Saleh","url":"https://rsau-abdulrachman.id/","telephone":"+6285286274337","address":{"@type":"PostalAddress","streetAddress":"Wisma Aldiron, Jl. Dirgantara Raya, Pancoran","addressLocality":"Jakarta Selatan","addressRegion":"DKI Jakarta","postalCode":"12770","addressCountry":"ID"},"geo":{"@type":"GeoCoordinates","latitude":-6.236,"longitude":106.848},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"medicalSpecialty":["InfectiousDisease","Obstetric","Gynecologic","Ophthalmologic","Anesthesia"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mendaftar online di RSAU?","acceptedAnswer":{"@type":"Answer","text":"Klik tombol Daftar Online, pilih poliklinik atau dokter beserta jadwal yang tersedia, lengkapi data diri, lalu nomor tiket langsung terbit. Tiket dapat dilihat kembali kapan saja melalui halaman Cek Tiket."}},{"@type":"Question","name":"Apakah RSAU melayani pasien umum non-TNI?","acceptedAnswer":{"@type":"Answer","text":"Ya. Selain prajurit dan keluarga besar TNI AU, RSAU Prof. dr. Abdulrachman Saleh terbuka untuk masyarakat umum dengan prosedur pendaftaran yang sama."}},{"@type":"Question","name":"Apakah menerima BPJS Kesehatan dan asuransi lain?","acceptedAnswer":{"@type":"Answer","text":"Ya, kami menerima BPJS Kesehatan serta asuransi rekanan. Bawa kartu identitas dan kartu penjamin Anda saat berobat; petugas loket akan membantu verifikasi kepesertaan."}},{"@type":"Question","name":"Dokumen apa saja yang perlu dibawa saat berobat?","acceptedAnswer":{"@type":"Answer","text":"KTP/identitas resmi, kartu BPJS atau asuransi (bila ada), serta hasil pemeriksaan atau resep sebelumnya bila merupakan kunjungan lanjutan. Untuk pemeriksaan MCU cukup identitas dan bukti pendaftaran."}},{"@type":"Question","name":"Bagaimana cara melihat, mengubah, atau membatalkan tiket kunjungan?","acceptedAnswer":{"@type":"Answer","text":"Masukkan nomor tiket di halaman Cek Tiket untuk melihat status. Dari halaman yang sama Anda dapat menjadwalkan ulang (reschedule) atau membatalkan kunjungan hingga sehari sebelum jadwal."}},{"@type":"Question","name":"Apakah tersedia layanan gawat darurat 24 jam?","acceptedAnswer":{"@type":"Answer","text":"Ya, IGD beroperasi 24 jam setiap hari untuk penanganan kegawatdaruratan. Untuk kondisi yang mengancam nyawa, segera datang langsung atau hubungi nomor darurat terdekat."}},{"@type":"Question","name":"Bagaimana melihat jadwal praktik dokter spesialis?","acceptedAnswer":{"@type":"Answer","text":"Jadwal praktik seluruh dokter spesialis dapat dilihat pada halaman Dokter & Jadwal, termasuk poliklinik tujuan dan jam praktik setiap harinya."}},{"@type":"Question","name":"Bagaimana cara menyampaikan pengaduan atau saran?","acceptedAnswer":{"@type":"Answer","text":"Gunakan formulir pada halaman Kontak atau hubungi kami via WhatsApp. Setiap laporan masuk ke sistem penjaminan mutu dan akan ditindaklanjuti oleh tim kami."}},{"@type":"Question","name":"Di mana lokasi RSAU dan bagaimana aksesnya?","acceptedAnswer":{"@type":"Answer","text":"Kami berlokasi di Wisma Aldiron, Jl. Dirgantara Raya, Pancoran, Jakarta Selatan. Peta dan petunjuk arah tersedia pada halaman Kontak."}},{"@type":"Question","name":"Apakah tersedia layanan Medical Check-Up (MCU)?","acceptedAnswer":{"@type":"Answer","text":"Ya, tersedia paket Medical Check-Up untuk individual maupun instansi. Pilih layanan Medical Check-Up saat pendaftaran online atau konsultasikan kebutuhan Anda via WhatsApp."}}]}</script>
+  </head>
+  <body>
+    <div id="root"><div class="site-shell"><header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="/" aria-label="nav:beranda">
+            <span class="brand-logo" aria-hidden="true">
+                <img src="/assets/img/logo-rsau-40.png?v=1790378871" srcset="/assets/img/logo-rsau-40.png?v=1790378871 1x, /assets/img/logo-rsau-84.png?v=1790378903 2x" alt="" width="40" height="40" loading="eager">
+            </span>
+            <span class="brand-text">
+                <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                <span class="brand-name" data-i18n="footer:brand-name">RSAU dr. Abdulrachman Saleh</span>
+            </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="nav:beranda">
+            <a href="/" class="active" data-i18n="nav:beranda">Beranda</a>
+            <a href="/profil" class="" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" class="" data-i18n="nav:layanan">Layanan</a>
+            <a href="/dokter" class="" data-i18n="nav:dokter">Dokter</a>
+            <a href="/tarif" class="" data-i18n="nav:tarif">Tarif</a>
+            <a href="/berita" class="" data-i18n="nav:berita">Berita</a>
+            <a href="/kontak" class="" data-i18n="nav:kontak">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn search-btn" type="button" id="searchToggle" aria-label="Cari cepat (Ctrl+K)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            </button>
+            <a class="btn btn-gold btn-sm header-cta" href="/daftar" data-i18n="cta:daftar">Daftar Online</a>
+            <div class="theme-lang-bar" role="group" aria-label="Tema, bahasa, dan tampilan">
+                <div class="a11y-wrap">
+                    <button class="btn-theme btn-a11y" type="button" id="a11yToggle" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="a11yMenu"
+                            aria-label="Pengaturan tampilan: ukuran teks dan kontras"
+                            title="Pengaturan tampilan">
+                        <span class="a11y-glyph" aria-hidden="true">Aa</span>
+                    </button>
+                    <div class="a11y-menu" id="a11yMenu" role="group" aria-label="Pengaturan tampilan" hidden>
+                        <p class="a11y-title">Ukuran teks</p>
+                        <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                            <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                            <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                            <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+                        </div>
+                        <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                            <span>Kontras tinggi</span>
+                            <span class="a11y-switch" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-theme" type="button" id="themeToggle" aria-label="theme:toggle" title="theme:toggle">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
+                <div class="lang-wrap">
+                    <button class="btn-lang" type="button" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-label="lang:pilih" data-i18n="lang:pilih" style="position:relative">
+                        <span id="langLabel">ID</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="lang-menu" id="langMenu" role="menu" aria-label="Bahasa" hidden>
+                        <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                        <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                        <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                        <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                        <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                    </div>
+                </div>
+            </div>
+            <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile" hidden>
+        <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;padding:0 .2rem">
+            <button class="btn-theme" type="button" id="themeToggleMobile" aria-label="Ganti tema">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            </button>
+            <div class="lang-wrap" style="margin-left:auto">
+                <button class="btn-lang" type="button" id="langToggleMobile" aria-haspopup="true" aria-expanded="false" aria-controls="langMenuMobile" aria-label="Pilih bahasa" title="Pilih bahasa">
+                    <span id="langLabelMobile">ID</span>
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="lang-menu" id="langMenuMobile" role="menu" aria-label="Bahasa" hidden style="right:0;top:calc(100% + 6px);min-width:170px">
+                    <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                    <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                    <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                    <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                    <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="a11y-mobile" role="group" aria-label="Ukuran teks dan kontras">
+            <span class="a11y-label">Ukuran teks</span>
+            <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+            </div>
+            <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                <span>Kontras tinggi</span>
+                <span class="a11y-switch" aria-hidden="true"></span>
+            </button>
+        </div>
+        <a href="/">Beranda</a>
+        <a href="/profil">Profil</a>
+        <a href="/layanan">Layanan</a>
+        <a href="/status-layanan">Status Layanan</a>
+        <a href="/dokter">Direktori Dokter</a>
+        <a href="/jadwal-dokter">Jadwal Dokter</a>
+        <a href="/tarif">Tarif</a>
+        <a href="/estimasi-biaya">Estimasi Biaya</a>
+        <a href="/berita">Berita</a>
+        <a href="/galeri">Galeri</a>
+        <a href="/mutu/informasi">Mutu & Keselamatan</a>
+        <a href="/karier">Karier</a>
+        <a href="/unduhan#leaflet">Leaflet Edukasi</a>
+        <a href="/unduhan">Unduhan</a>
+        <a href="/kontak">Kontak</a>
+        <a class="mobile-menu-cta" href="/daftar">Daftar Online</a>
+    </nav>
+
+    <!-- Pencarian overlay -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+        <div class="search-box" role="dialog" aria-label="Pencarian">
+            <input type="search" id="searchInput" placeholder="Cari layanan, dokter, berita…" autocomplete="off" aria-label="Kata kunci pencarian">
+            <ul class="search-results" id="searchResults" role="listbox"></ul>
+            <p class="search-hint">Tekan Esc untuk menutup</p>
+        </div>
+    </div>
+</header></div><main id="main" tabindex="-1"><!-- LCP hero: dimuat sebagai <img> berprioritas (fetchpriority + preload) agar
+     browser mendeteksinya sejak HTML awal, bukan setelah CSS selesai. -->
+
+<!-- HERO -->
+<section class="hero">
+    <picture><source sizes="100vw" srcset="/assets/img/opt/gedung-hero-tanpa-teks-jpg-480.avif 480w, /assets/img/opt/gedung-hero-tanpa-teks-jpg-800.avif 800w" type="image/avif"><source sizes="100vw" srcset="/assets/img/opt/gedung-hero-tanpa-teks-jpg-480.webp 480w, /assets/img/opt/gedung-hero-tanpa-teks-jpg-800.webp 800w" type="image/webp">
+        
+        <img sizes="100vw" srcset="/assets/img/opt/gedung-hero-tanpa-teks-jpg-480.webp 480w, /assets/img/opt/gedung-hero-tanpa-teks-jpg-800.webp 800w" loading="eager" class="hero-bg" src="/assets/img/opt/gedung-hero-tanpa-teks-jpg-800.webp" alt="" aria-hidden="true" fetchpriority="high" decoding="async" width="960" height="1280">
+    </picture>
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+        <div class="hero-content">
+            <p class="badge-pill reveal">RUMAH SAKIT TNI AU · PANCORAN</p>
+            <h1 class="hero-title reveal" style="--d:.08s">IGD 24 jam &amp; <em>poliklinik spesialis</em> di Pancoran</h1>
+            <p class="hero-lead reveal" style="--d:.16s">RSAU Prof. dr. Abdulrachman Saleh melayani prajurit TNI AU, keluarga, dan masyarakat umum — IGD 24 jam, 12 poliklinik spesialis, laboratorium, radiologi, dan medical check-up di Jakarta Selatan.</p>
+            
+            <div class="hero-actions reveal" style="--d:.24s"><a class="btn btn-gold btn-lg" href="/daftar">Daftar Online<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a><a class="btn btn-outline btn-lg" href="tel:+6285286274337" aria-label="Telepon IGD"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 14l5 2v3a1 1 0 0 1-1.1 1A16.5 16.5 0 0 1 4 5.1 1 1 0 0 1 5 4z" /></svg>IGD 24 jam</a></div>
+            
+            <ul class="hero-chips reveal" style="--d:.36s">
+                <li data-i18n="hero:chip1">IGD 24 jam</li>
+                <li data-i18n="hero:chip2">BPJS Kesehatan &amp; asuransi rekanan</li>
+                <li data-i18n="hero:chip3">12 poliklinik spesialis</li>
+                <li data-i18n="hero:chip4">Medical Check-Up</li>
+            </ul>
+            <p class="hero-live reveal" style="--d:.44s" id="antrianLive" hidden>
+                <span class="live-dot" aria-hidden="true"></span>
+                <span id="antrianLiveText">Memuat antrian hari ini…</span>
+            </p>
+            <p class="hero-note reveal" style="--d:.5s">Layanan tertentu ditampilkan sebagai indikatif dan mengikuti kesiapan operasional dan ketentuan perizinan.</p>
+        </div>
+
+        <aside class="hero-card reveal" style="--d:.2s" aria-label="Ringkasan rumah sakit">
+            <div class="hero-card-head">
+                <span class="hero-card-avatar" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4" /><path d="M4 21a8 8 0 0116 0" /></svg>
+                </span>
+                <div>
+                    <p class="kicker">KEPALA RUMAH SAKIT</p>
+                    <p class="hero-card-name">Kolonel Kes dr. I Wayan Sumandyasa</p>
+                    <p class="hero-card-sub">Sp.OG., M.I.Pol., M.A.R.S. · NRP 529215</p>
+                </div>
+            </div>
+            <div class="stat-grid">
+                <div class="stat"><p class="kicker">LOKASI</p><p class="stat-value">Pancoran</p><p class="stat-sub">Jakarta Selatan</p></div>
+                <div class="stat">
+      <p class="kicker">KAPASITAS</p>
+      <details class="bed-details">
+        <summary class="stat-value">101 TT<span class="bed-hint">rincian</span></summary>
+        <div class="bed-panel">
+          <p class="bed-panel-title">Rincian tempat tidur</p>
+          <ul class="bed-list">
+            <li><span>Kelas 2 · Lt 5</span><strong>32 TT</strong></li><li><span>Kelas 1 · Lt 6</span><strong>16 TT</strong></li><li><span>Kelas 1 · Lt 7</span><strong>11 TT</strong></li><li><span>Kelas 1 · Lt 8</span><strong>14 TT</strong></li><li><span>VIP</span><strong>4 TT</strong></li><li><span>ICU</span><strong>12 TT</strong></li><li><span>NICU</span><strong>3 TT</strong></li><li><span>PICU</span><strong>3 TT</strong></li><li><span>Isolasi / HLIU</span><strong>6 TT</strong></li>
+            <li class="bed-total"><span>Total</span><strong>101 TT</strong></li>
+          </ul>
+        </div>
+      </details>
+      <p class="stat-sub">proses perizinan</p></div>
+                <div class="stat"><p class="kicker">IGD</p><p class="stat-value">24/7</p><p class="stat-sub">mengikuti kesiapan</p></div>
+                <div class="stat"><p class="kicker">POLIKLINIK</p><p class="stat-value">Multi</p><p class="stat-sub">umum &amp; spesialis</p></div>
+            </div>
+        </aside>
+    </div>
+</section>
+
+
+
+<!-- QUICK LINKS -->
+<section class="quick-links">
+    <div class="container">
+        <div class="quick-grid">
+            <a class="quick-card reveal" href="/kontak#igd"><span class="quick-ico">🚑</span><span><strong data-i18n="quick:igd">IGD</strong><small data-i18n="quick:igd-sub">Kegawatdaruratan</small></span></a>
+            <a class="quick-card reveal" style="--d:.06s" href="/jadwal-dokter"><span class="quick-ico">📅</span><span><strong data-i18n="quick:schedule">Jadwal Dokter</strong><small data-i18n="quick:schedule-sub">Cek praktik</small></span></a>
+            <a class="quick-card reveal" style="--d:.12s" href="/daftar"><span class="quick-ico">🎫</span><span><strong data-i18n="quick:register">Pendaftaran</strong><small data-i18n="quick:register-sub">Alur pasien</small></span></a>
+            <a class="quick-card reveal" style="--d:.18s" href="/tarif"><span class="quick-ico">💳</span><span><strong data-i18n="quick:tariff">Tarif</strong><small data-i18n="quick:tariff-sub">Cari biaya</small></span></a>
+            <a class="quick-card reveal" style="--d:.24s" href="/berita"><span class="quick-ico">📰</span><span><strong data-i18n="quick:news">Berita</strong><small data-i18n="quick:news-sub">Info terbaru</small></span></a>
+            <a class="quick-card reveal" style="--d:.3s" href="/pengaduan"><span class="quick-ico">📮</span><span><strong data-i18n="quick:feedback">Pengaduan</strong><small data-i18n="quick:feedback-sub">Kirim masukan</small></span></a>
+        </div>
+        <div class="center quick-leaflet">
+            <a class="btn btn-ghost" href="/unduhan#leaflet">Buka Leaflet Edukasi</a>
+        </div>
+    </div>
+</section>
+
+<!-- TENTANG -->
+
+
+<!-- VISI MISI -->
+
+
+<!-- GALERI -->
+
+
+<!-- LAYANAN -->
+<section class="section alt" id="layanan">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="kicker reveal">LAYANAN UNGGULAN</p>
+                <h2 class="reveal" style="--d:.06s">Pelayanan yang direncanakan</h2>
+                <p class="muted reveal" style="--d:.1s">Setiap layanan ditampilkan dengan status kesiapan operasional.</p>
+            </div>
+            <a class="btn btn-ghost reveal" href="/layanan">Semua Layanan →</a>
+        </div>
+        <div class="card-grid">
+                            <article class="service-card reveal" data-slug="poliklinik-umum-spesialis" style="--d:0s">
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/poliklinik-umum-spesialis">Poliklinik Umum &amp; Spesialis</a></h3>
+                <p>Konsultasi dokter umum dan spesialis.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="rawat-inap" style="--d:0.07s">
+                                <div class="service-photo"><picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-rawat-inap-480.avif 480w, /assets/img/opt/fasilitas-rawat-inap-800.avif 800w, /assets/img/opt/fasilitas-rawat-inap-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-rawat-inap-480.webp 480w, /assets/img/opt/fasilitas-rawat-inap-800.webp 800w, /assets/img/opt/fasilitas-rawat-inap-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-rawat-inap-480.webp 480w, /assets/img/opt/fasilitas-rawat-inap-800.webp 800w, /assets/img/opt/fasilitas-rawat-inap-1200.webp 1200w" src="/assets/img/opt/fasilitas-rawat-inap-1200.webp" alt="Rawat Inap" loading="lazy" decoding="async"></picture></div>
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/rawat-inap">Rawat Inap</a></h3>
+                <p>Kamar perawatan kelas III, II, I sesuai ketersediaan.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="igd" style="--d:0.14s">
+                                <div class="service-photo"><picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.avif 480w, /assets/img/opt/fasilitas-igd-800.avif 800w, /assets/img/opt/fasilitas-igd-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.webp 480w, /assets/img/opt/fasilitas-igd-800.webp 800w, /assets/img/opt/fasilitas-igd-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.webp 480w, /assets/img/opt/fasilitas-igd-800.webp 800w, /assets/img/opt/fasilitas-igd-1200.webp 1200w" src="/assets/img/opt/fasilitas-igd-1200.webp" alt="Instalasi Gawat Darurat" loading="lazy" decoding="async"></picture></div>
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/igd">Instalasi Gawat Darurat</a></h3>
+                <p>Layanan kegawatdaruratan 24 jam.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="laboratorium" style="--d:0.21s">
+                                <div class="service-photo"><picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-laboratorium-480.avif 480w, /assets/img/opt/layanan-laboratorium-800.avif 800w, /assets/img/opt/layanan-laboratorium-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-laboratorium-480.webp 480w, /assets/img/opt/layanan-laboratorium-800.webp 800w, /assets/img/opt/layanan-laboratorium-1200.webp 1200w" type="image/webp"><img height="677" width="1200" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-laboratorium-480.webp 480w, /assets/img/opt/layanan-laboratorium-800.webp 800w, /assets/img/opt/layanan-laboratorium-1200.webp 1200w" src="/assets/img/opt/layanan-laboratorium-1200.webp" alt="Laboratorium" loading="lazy" decoding="async"></picture></div>
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/laboratorium">Laboratorium</a></h3>
+                <p>Pemeriksaan laboratorium klinik dasar dan lanjutan.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="radiologi" style="--d:0s">
+                                <div class="service-photo"><picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-radiologi-ct-scan-480.avif 480w, /assets/img/opt/layanan-radiologi-ct-scan-800.avif 800w, /assets/img/opt/layanan-radiologi-ct-scan-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-radiologi-ct-scan-480.webp 480w, /assets/img/opt/layanan-radiologi-ct-scan-800.webp 800w, /assets/img/opt/layanan-radiologi-ct-scan-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-radiologi-ct-scan-480.webp 480w, /assets/img/opt/layanan-radiologi-ct-scan-800.webp 800w, /assets/img/opt/layanan-radiologi-ct-scan-1200.webp 1200w" src="/assets/img/opt/layanan-radiologi-ct-scan-1200.webp" alt="Radiologi" loading="lazy" decoding="async"></picture></div>
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/radiologi">Radiologi</a></h3>
+                <p>Rontgen, USG, dan pemeriksaan pencitraan lain.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="farmasi" style="--d:0.07s">
+                                <div class="service-photo"><picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-farmasi-480.avif 480w, /assets/img/opt/layanan-farmasi-800.avif 800w, /assets/img/opt/layanan-farmasi-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-farmasi-480.webp 480w, /assets/img/opt/layanan-farmasi-800.webp 800w, /assets/img/opt/layanan-farmasi-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/layanan-farmasi-480.webp 480w, /assets/img/opt/layanan-farmasi-800.webp 800w, /assets/img/opt/layanan-farmasi-1200.webp 1200w" src="/assets/img/opt/layanan-farmasi-1200.webp" alt="Farmasi" loading="lazy" decoding="async"></picture></div>
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/farmasi">Farmasi</a></h3>
+                <p>Pelayanan resep dan obat.</p>
+            </article>
+                            <article class="service-card reveal" data-slug="medical-checkup" style="--d:0.14s">
+                                <div class="service-ico" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 4.8a5 5 0 007 7l5.5 5.5a2.1 2.1 0 003-3l-8-8" /><path d="M9 9a2 2 0 102.8 2.8" /></svg>
+                </div>
+                <h3><a href="/layanan/medical-checkup">Medical Check-Up</a></h3>
+                <p>Pemeriksaan kesehatan berkala.</p>
+            </article>
+                    </div>
+    </div>
+</section>
+
+<!-- PROMO & KAMPANYE (dikelola di admin: Konten → Promo & Kampanye) -->
+
+
+<!-- DOKTER -->
+<section class="section" id="dokter">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="kicker reveal">TIM MEDIS</p>
+                <h2 class="reveal" style="--d:.06s">Dokter kami</h2>
+                <p class="muted reveal" style="--d:.1s">Sekilas tim dokter spesialis. Untuk jadwal lengkap dan konfirmasi praktik, kunjungi halaman Jadwal Dokter atau hubungi WhatsApp resmi.</p>
+            </div>
+            <a class="btn btn-ghost reveal" href="/dokter">Semua Dokter →</a>
+        </div>
+        <div class="doctor-grid">
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/ardita-soeselo">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>Ardita Soeselo</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                <span class="text-link-sm">Lihat jadwal →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-ary-eko-arjuananto-sp-pd">
+                    <span class="doctor-avatar photo doctor-poster" style="--portrait-left:-139.7619047619%;--portrait-top:-86.904761904762%;--portrait-width:257.14285714286%">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.avif 480w, /assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.webp 480w, /assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.webp 800w" type="image/webp"><img sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.webp 480w, /assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.webp 800w" src="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.webp" alt="Foto Ary Eko Arjunanto, Sp.P.D" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>Ary Eko Arjunanto, Sp.P.D</h3>
+                <p class="doctor-spec">Sp.P.D</p>
+                <span class="text-link-sm">Lihat jadwal →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/crispinus-adhi-suryo">
+                    <span class="doctor-avatar" aria-hidden="true">C</span>
+                <h3>Crispinus Adhi Suryo</h3>
+                <p class="doctor-spec">Sp.An</p>
+                <span class="text-link-sm">Lihat jadwal →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.21s" href="/dokter/faida-susantinah">
+                    <span class="doctor-avatar" aria-hidden="true">F</span>
+                <h3>Faida Susantinah</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                <span class="text-link-sm">Lihat jadwal →</span>
+            </a>
+                    </div>
+    </div>
+</section>
+
+<!-- TESTIMONI -->
+
+
+<!-- MUTU -->
+<section class="section mutu">
+    <div class="container mutu-grid">
+        <div>
+            <p class="kicker reveal">MUTU &amp; KESELAMATAN PASIEN</p>
+            <h2 class="reveal" style="--d:.06s">Komitmen pada pelayanan yang aman dan bermutu</h2>
+            <p class="reveal" style="--d:.12s">RSAU Prof. dr. Abdulrachman Saleh berkomitmen menyelenggarakan pelayanan kesehatan yang aman, bermutu, profesional, humanis, dan berorientasi pada keselamatan pasien.</p>
+            <div class="about-actions reveal" style="--d:.18s">
+                <a class="btn btn-gold" href="/mutu">Pelajari Komitmen Mutu</a>
+                <a class="btn btn-outline" href="/pengaduan">Kirim Pengaduan / Saran</a>
+            </div>
+        </div>
+        <ul class="check-list reveal" style="--d:.24s">
+            <li>Enam Sasaran Keselamatan Pasien</li>
+            <li>Indikator mutu prioritas terpantau</li>
+            <li>Program PPI dan K3RS aktif</li>
+            <li>Kanal pelaporan insiden terbuka</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CARA DAFTAR -->
+<section class="section alt" id="cara-daftar">
+    <div class="container">
+        <p class="kicker reveal">PENDAFTARAN ONLINE</p>
+        <h2 class="reveal" style="--d:.06s">Tiga langkah, tanpa antre panjang</h2>
+        <p class="muted reveal" style="--d:.1s">Daftar dari rumah, pilih jam praktik, dan pantau nomor antrian dari ponsel Anda.</p>
+        <ol class="steps">
+            <li class="reveal" style="--d:.1s"><span class="step-num">01</span><h3>Pilih layanan &amp; dokter</h3><p>Tentukan poliklinik atau dokter, lalu cek slot jadwal yang tersedia.</p></li>
+            <li class="reveal" style="--d:.18s"><span class="step-num">02</span><h3>Isi data &amp; dapatkan tiket</h3><p>Lengkapi data diri dan penjamin. Nomor tiket langsung terbit.</p></li>
+            <li class="reveal" style="--d:.26s"><span class="step-num">03</span><h3>Datang &amp; pantau antrian</h3><p>Tunjukkan tiket di loket. Nomor antrian bisa dipantau real-time.</p></li>
+        </ol>
+        <div class="cta-band reveal">
+            <div>
+                <p>Butuh bantuan memilih layanan? Tim kami siap membantu lewat WhatsApp resmi.</p>
+                <div class="about-actions">
+                    <a class="btn btn-gold" href="/daftar">Daftar Sekarang</a>
+                    <a class="btn btn-outline" href="https://wa.me/6285286274337?text=Halo%20RSAU%2C%20saya%20ingin%20mendaftar%20online." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+
+
+
+<!-- BERITA -->
+<section class="section">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="kicker reveal">BERITA &amp; PENGUMUMAN</p>
+                <h2 class="reveal" style="--d:.06s">Informasi terbaru</h2>
+            </div>
+            <a class="btn btn-ghost reveal" href="/berita">Semua Berita →</a>
+        </div>
+        <div class="news-grid">
+                        <article class="news-card reveal" style="--d:0s">
+                <div class="news-media photo">
+                                        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/kegiatan-mcu-bpk-ri-480.avif 480w, /assets/img/opt/kegiatan-mcu-bpk-ri-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/kegiatan-mcu-bpk-ri-480.webp 480w, /assets/img/opt/kegiatan-mcu-bpk-ri-800.webp 800w" type="image/webp"><img height="448" width="933" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/kegiatan-mcu-bpk-ri-480.webp 480w, /assets/img/opt/kegiatan-mcu-bpk-ri-800.webp 800w" src="/assets/img/opt/kegiatan-mcu-bpk-ri-800.webp" alt="Wamenkes II Tinjau Mutu Layanan dan Fasilitas RSAU Abdulrachman Saleh" loading="lazy" decoding="async"></picture>
+                                        <span class="news-cat">Kunjungan</span>
+                </div>
+                <div class="news-body">
+                    <time datetime="2026-10-29 15:30:00">29 Okt 2026</time>
+                    <h3><a href="/berita/wamenkes-ii-tinjau-mutu-layanan-rsau-abdulrachman-saleh">Wamenkes II Tinjau Mutu Layanan dan Fasilitas RSAU Abdulrachman Saleh</a></h3>
+                    <p>Wakil Menteri Kesehatan RI dr. Benjamin Paulus Octavianus, Sp.P., FISR meninjau mutu pelayanan dan fasilitas medis RSAU…</p>
+                </div>
+            </article>
+                        <article class="news-card reveal" style="--d:0.08s">
+                <div class="news-media photo">
+                                        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-area-pelayanan-480.avif 480w, /assets/img/opt/fasilitas-area-pelayanan-800.avif 800w, /assets/img/opt/fasilitas-area-pelayanan-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-area-pelayanan-480.webp 480w, /assets/img/opt/fasilitas-area-pelayanan-800.webp 800w, /assets/img/opt/fasilitas-area-pelayanan-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-area-pelayanan-480.webp 480w, /assets/img/opt/fasilitas-area-pelayanan-800.webp 800w, /assets/img/opt/fasilitas-area-pelayanan-1200.webp 1200w" src="/assets/img/opt/fasilitas-area-pelayanan-1200.webp" alt="RSAU Abdulrachman Saleh Masuki Tahap Sinkronisasi Perizinan" loading="lazy" decoding="async"></picture>
+                                        <span class="news-cat">Pengumuman</span>
+                </div>
+                <div class="news-body">
+                    <time datetime="2026-09-24 20:09:49">24 Sep 2026</time>
+                    <h3><a href="/berita/sagraha-abhipraya-nawasena">RSAU Abdulrachman Saleh Masuki Tahap Sinkronisasi Perizinan</a></h3>
+                    <p>Proses perizinan rumah sakit berjalan sesuai target dengan dukungan Kemenkes dan Dinkes DKI Jakarta.</p>
+                </div>
+            </article>
+                        <article class="news-card reveal" style="--d:0.16s">
+                <div class="news-media photo">
+                                        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.avif 480w, /assets/img/opt/fasilitas-igd-800.avif 800w, /assets/img/opt/fasilitas-igd-1200.avif 1200w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.webp 480w, /assets/img/opt/fasilitas-igd-800.webp 800w, /assets/img/opt/fasilitas-igd-1200.webp 1200w" type="image/webp"><img height="903" width="1600" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/fasilitas-igd-480.webp 480w, /assets/img/opt/fasilitas-igd-800.webp 800w, /assets/img/opt/fasilitas-igd-1200.webp 1200w" src="/assets/img/opt/fasilitas-igd-1200.webp" alt="IGD RSAU Siap Melayani 24 Jam" loading="lazy" decoding="async"></picture>
+                                        <span class="news-cat">Layanan</span>
+                </div>
+                <div class="news-body">
+                    <time datetime="2026-09-21 20:09:49">21 Sep 2026</time>
+                    <h3><a href="/berita/pelayanan-igd-24-jam">IGD RSAU Siap Melayani 24 Jam</a></h3>
+                    <p>Instalasi Gawat Darurat beroperasi penuh 24 jam dengan tim dokter jaga terlatih.</p>
+                </div>
+            </article>
+                    </div>
+    </div>
+</section>
+
+<!-- KONTAK -->
+<section class="section alt" id="kontak">
+    <div class="container contact-grid">
+        <div>
+            <p class="kicker reveal">KONTAK &amp; LOKASI</p>
+            <h2 class="reveal" style="--d:.06s">Kami di Pancoran, Jakarta Selatan</h2>
+            <dl class="contact-list reveal" style="--d:.12s">
+                <div><dt>Alamat</dt><dd>Wisma Aldiron, Jl. Dirgantara Raya, Pancoran, Kota Jakarta Selatan, DKI Jakarta 12770.</dd></div>
+                <div><dt>Kontak (WhatsApp)</dt><dd><a href="https://wa.me/6285286274337" target="_blank" rel="noopener">+62 852-8627-4337</a></dd></div>
+                <div><dt>Jam Operasional</dt><dd>IGD 24 jam. Jadwal rawat jalan: lihat halaman jadwal dokter.</dd></div>
+            </dl>
+            <a class="btn btn-ghost reveal" style="--d:.18s" href="/kontak">Halaman Kontak &amp; Peta →</a>
+        </div>
+        <div class="card reveal" style="--d:.24s">
+            <p class="kicker">RINGKASAN</p>
+            <ul class="dash-list">
+                <li>12 poliklinik spesialis &amp; sub-spesialis</li>
+                <li>101 tempat tidur rawat inap</li>
+                <li>IGD 24 jam &amp; farmasi rumah sakit</li>
+                <li>Dukungan BPJS Kesehatan &amp; asuransi rekanan</li>
+            </ul>
+        </div>
+    </div>
+</section></main><div class="site-shell"><footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <img src="/assets/img/logo-rsau-64.png?v=1790378871" alt="" width="40" height="40" loading="lazy">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                    <span class="brand-name" data-i18n="footer:brand-name">RSAU Prof. dr. Abdulrachman Saleh</span>
+                </span>
+            </div>
+            <p data-i18n="footer:brand-desc">Rumah sakit TNI AU di Pancoran, Jakarta Selatan — layanan kesehatan bermutu bagi prajurit, keluarga, dan masyarakat umum.</p>
+            <p class="footer-note" data-i18n="footer:brand-desc" style="font-size:.8rem!important;opacity:.8">Sebagian layanan bersifat indikatif dan mengikuti kesiapan operasional serta ketentuan perizinan.</p>
+
+            <form class="footer-newsletter" method="post" action="/newsletter">
+                                <label class="kicker" for="footerEmail" data-i18n="footer:newsletter-label">NEWSLETTER</label>
+                <p data-i18n="footer:newsletter-desc">Info kesehatan & jadwal terbaru langsung ke email.</p>
+                <div class="newsletter-row">
+                    <input type="email" id="footerEmail" name="email" placeholder="email@anda.com" required maxlength="120" data-i18n="footer:email-placeholder">
+                    <button type="submit" class="btn btn-gold" aria-label="footer:newsletter-label" data-i18n="footer:subscribe">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+                        Berlangganan newsletter
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <nav class="footer-col" aria-label="footer:nav">
+            <p class="kicker" data-i18n="footer:nav">NAVIGASI</p>
+            <a href="/profil" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" data-i18n="nav:layanan">Layanan</a>
+        <a href="/status-layanan" data-i18n="nav:status">Status Layanan</a>
+            <a href="/dokter" data-i18n="nav:dokter">Direktori Dokter</a>
+            <a href="/jadwal-dokter" data-i18n="nav:jadwal">Jadwal Praktik</a>
+            <a href="/tarif" data-i18n="nav:tarif">Tarif</a>
+            <a href="/estimasi-biaya" data-i18n="nav:estimasi">Estimasi Biaya</a>
+            <a href="/daftar" data-i18n="nav:daftar">Pendaftaran Online</a>
+            <a href="/tiket" data-i18n="nav:tiket">Cek Tiket Antrean</a>
+            <a href="/reschedule" data-i18n="nav:reschedule">Reschedule Kunjungan</a>
+            <a href="/riwayat" data-i18n="nav:riwayat">Riwayat Kunjungan</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="footer:info">
+            <p class="kicker" data-i18n="footer:info">INFORMASI</p>
+            <a href="/berita" data-i18n="nav:berita">Berita & Pengumuman</a>
+            <a href="/galeri" data-i18n="nav:galeri">Galeri</a>
+            <a href="/mutu/informasi" data-i18n="nav:mutu">Mutu & Keselamatan Pasien</a>
+            <a href="/karier" data-i18n="nav:karier">Karier</a>
+            <a href="/unduhan#leaflet" data-i18n="nav:unduhan">Leaflet Edukasi</a>
+            <a href="/unduhan" data-i18n="nav:unduhan">Unduhan</a>
+            <a href="/kontak" data-i18n="nav:kontak">Kontak & Lokasi</a>
+            <a href="/pengaduan" data-i18n="nav:pengaduan">Pengaduan & Saran</a>
+            <a href="/newsletter/berhenti" data-i18n="nav:pengaduan">Berhenti Berlangganan</a>
+        </nav>
+    </div>
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p data-i18n="footer:copyright">© 2026 RSAU Prof. dr. Abdulrachman Saleh. Hak cipta dilindungi.</p>
+            <p><span data-i18n="footer:lokasi">Pancoran, Jakarta Selatan</span></p>
+                    </div>
+    </div>
+</footer></div></div>
+  </body>
+</html>

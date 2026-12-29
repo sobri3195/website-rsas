@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dokter &amp; Spesialis — RSAU Prof. dr. Abdulrachman Saleh</title>
+    <meta name="description" content="Direktori dokter spesialis RSAU beserta jadwal praktik. Cari dokter by spesialisasi: jantung, kulit, mata, ibu dan anak, dan lainnya.">
+    <meta name="theme-color" content="#f4f6fb" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/css/style.min.css" />
+
+    <!-- Tema terang sebagai default (pasien & keluarga lebih nyaman membaca),
+         tema gelap tetap tersedia lewat tombol tema. Preferensi pengguna
+         disimpan dengan kunci yang sama seperti main.js situs PHP. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rsau_theme");
+          // "dark" adalah satu-satunya nilai yang dipertahankan; nilai kosong
+          // atau rusak jatuh ke tema terang.
+          if (stored !== "dark") {
+            if (stored !== "light") localStorage.setItem("rsau_theme", "light");
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <script type="module" crossorigin src="/assets/index-BV0RZKqX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSa55iHg.css">
+      <link rel="canonical" href="https://rsau-abdulrachman.id/dokter">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Dokter &amp; Spesialis — RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:description" content="Direktori dokter spesialis RSAU beserta jadwal praktik. Cari dokter by spesialisasi: jantung, kulit, mata, ibu dan anak, dan lainnya.">
+    <meta property="og:url" content="https://rsau-abdulrachman.id/dokter">
+    <meta property="og:image" content="https://rsau-abdulrachman.id/assets/img/gedung-hero-tanpa-teks.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://rsau-abdulrachman.id/dokter/ardita-soeselo","name":"Ardita Soeselo","description":"Sp.Rad"},{"@type":"ListItem","position":2,"url":"https://rsau-abdulrachman.id/dokter/dr-ary-eko-arjuananto-sp-pd","name":"Ary Eko Arjunanto, Sp.P.D","description":"Sp.P.D"},{"@type":"ListItem","position":3,"url":"https://rsau-abdulrachman.id/dokter/crispinus-adhi-suryo","name":"Crispinus Adhi Suryo","description":"Sp.An"},{"@type":"ListItem","position":4,"url":"https://rsau-abdulrachman.id/dokter/faida-susantinah","name":"Faida Susantinah","description":"Sp.Rad"},{"@type":"ListItem","position":5,"url":"https://rsau-abdulrachman.id/dokter/kirby-saputra","name":"Kirby Saputra","description":"Sp.An"},{"@type":"ListItem","position":6,"url":"https://rsau-abdulrachman.id/dokter/muhammad-taufiqur-rahman","name":"Muhammad taufiqur Rahman","description":"Sp.Rad"},{"@type":"ListItem","position":7,"url":"https://rsau-abdulrachman.id/dokter/wahyu-supriyanto","name":"Wahyu Supriyanto","description":"Dokter Umum"},{"@type":"ListItem","position":8,"url":"https://rsau-abdulrachman.id/dokter/dr-agung-supriyanto-sp-a","name":"dr. Agung Supriyanto, Sp.A","description":"Sp.A"},{"@type":"ListItem","position":9,"url":"https://rsau-abdulrachman.id/dokter/dr-anwar-lewa-sp-bp-re-m-biomed","name":"dr. Anwar Lewa, Sp. BP-RE, M.Biomed.","description":"Sp. BP-RE, M.Biomed.,"},{"@type":"ListItem","position":10,"url":"https://rsau-abdulrachman.id/dokter/dr-ardi-sp-jp","name":"dr. Ardi Yudha, Sp.JP","description":"Jantung"},{"@type":"ListItem","position":11,"url":"https://rsau-abdulrachman.id/dokter/dr-ardi-sp-jp-fiha","name":"dr. Ardi, Sp.JP., Fiha","description":"Sp.JP"},{"@type":"ListItem","position":12,"url":"https://rsau-abdulrachman.id/dokter/dr-arie-setyawan-sp-p-d-sp-p-d","name":"dr. Arie Setyawan, Sp.P.D, Sp.P.D","description":"Sp.P.D"},{"@type":"ListItem","position":13,"url":"https://rsau-abdulrachman.id/dokter/dr-asnominanda-sp-tht-kl","name":"dr. Asnominanda, Sp.THT-KL","description":"Sp.THT-KL"},{"@type":"ListItem","position":14,"url":"https://rsau-abdulrachman.id/dokter/dr-budiarsinta-sp-pa","name":"dr. Budiarsinta, Sp.PA","description":"Sp.PA"},{"@type":"ListItem","position":15,"url":"https://rsau-abdulrachman.id/dokter/cinantya-dwi-jayanti","name":"dr. Cinantya Dwi Jayanti, Sp.OG","description":"Sp.OG"},{"@type":"ListItem","position":16,"url":"https://rsau-abdulrachman.id/dokter/dedi-purnomo","name":"dr. Dedi Purnomo, Sp.M","description":"Mata"},{"@type":"ListItem","position":17,"url":"https://rsau-abdulrachman.id/dokter/dr-dedi-purnomo-sp-m","name":"dr. Dedi Purnomo, Sp.M","description":"Sp.M"},{"@type":"ListItem","position":18,"url":"https://rsau-abdulrachman.id/dokter/dr-dian-ariani-wirastuti-sp-pk","name":"dr. Dian Ariani Wirastuti, Sp.PK","description":"Sp.PK"},{"@type":"ListItem","position":19,"url":"https://rsau-abdulrachman.id/dokter/dr-dian-mulyawarman-sp-m","name":"dr. Dian Mulyawarman, Sp.M","description":"Sp.M"},{"@type":"ListItem","position":20,"url":"https://rsau-abdulrachman.id/dokter/dr-didik-kestito-sp-u","name":"dr. Didik Kestito, Sp.U","description":"Urologi"},{"@type":"ListItem","position":21,"url":"https://rsau-abdulrachman.id/dokter/dr-eka-novita-sp-pa","name":"dr. Eka Novita, Sp.PA","description":"Sp.PA"},{"@type":"ListItem","position":22,"url":"https://rsau-abdulrachman.id/dokter/dr-ferdik-sukma-wahyudin-sp-s","name":"dr. Ferdik Sukma Wahyudin, Sp.S","description":"Sp.S"},{"@type":"ListItem","position":23,"url":"https://rsau-abdulrachman.id/dokter/dr-ferry-lasemawati-sp-rad","name":"dr. Ferry Lasemawati, Sp.RAD","description":"Sp.Rad"},{"@type":"ListItem","position":24,"url":"https://rsau-abdulrachman.id/dokter/dr-gideon-ardhya-trinovianto-sp-b","name":"dr. Gideon Ardhya Trinovianto, Sp.B","description":"Sp.B"},{"@type":"ListItem","position":25,"url":"https://rsau-abdulrachman.id/dokter/dr-hambrah-sri-atradewi","name":"dr. Hambrah Sri Atradewi","description":"Sp.A"},{"@type":"ListItem","position":26,"url":"https://rsau-abdulrachman.id/dokter/dr-hana-ayunda-dewayanti","name":"dr. Hana Ayunda Dewayanti","description":""},{"@type":"ListItem","position":27,"url":"https://rsau-abdulrachman.id/dokter/dr-i-gede-vasmana-sp-kj","name":"dr. I Gede Vasmana, Sp.KJ","description":"Kesehatan Jiwa"},{"@type":"ListItem","position":28,"url":"https://rsau-abdulrachman.id/dokter/dr-i-wayan-sumandyasa-sp-og","name":"dr. I Wayan Sumandyasa, Sp.OG., M.I.Pol., M.A.R.S","description":"Sp.OG"},{"@type":"ListItem","position":29,"url":"https://rsau-abdulrachman.id/dokter/dr-indarto","name":"dr. Indarto","description":"Anestesi"},{"@type":"ListItem","position":30,"url":"https://rsau-abdulrachman.id/dokter/dr-laras-hapsari-sp-kfr-sp-kp","name":"dr. Laras Hapsari, Sp.KFR., Sp.KP","description":"Sp.KFR., Sp.KP"},{"@type":"ListItem","position":31,"url":"https://rsau-abdulrachman.id/dokter/dr-lea-ratna-lestari-sp-gk","name":"dr. Lea Ratna Lestari, Sp.GK","description":"Sp.GK"},{"@type":"ListItem","position":32,"url":"https://rsau-abdulrachman.id/dokter/dr-muslim-thaher-sp-pd","name":"dr. Muslim Thaher, Sp.PD","description":"Sp.PD"},{"@type":"ListItem","position":33,"url":"https://rsau-abdulrachman.id/dokter/dr-nikolas-ardito-s-sp-rad-k-r-i","name":"dr. Nikolas Ardito S, Sp.RAD., (K)R.I.","description":"Sp.Rad"},{"@type":"ListItem","position":34,"url":"https://rsau-abdulrachman.id/dokter/dr-nunik-sp-mk","name":"dr. Nunik, Sp.MK","description":"Sp.MK"},{"@type":"ListItem","position":35,"url":"https://rsau-abdulrachman.id/dokter/dr-randy-zainubun-sp-e-m","name":"dr. Randy Zainubun, Sp.E.M","description":"Sp.E.M"},{"@type":"ListItem","position":36,"url":"https://rsau-abdulrachman.id/dokter/dr-richard-sibarani-sp-rad","name":"dr. Richard Sibarani, Sp.RAD","description":"Sp.RAD"},{"@type":"ListItem","position":37,"url":"https://rsau-abdulrachman.id/dokter/dr-ruth-sp-m","name":"dr. Ruth, Sp.M","description":"Mata"},{"@type":"ListItem","position":38,"url":"https://rsau-abdulrachman.id/dokter/dr-sagitha-sp-ot","name":"dr. Sagitha, Sp.OT","description":"Ortopedi"},{"@type":"ListItem","position":39,"url":"https://rsau-abdulrachman.id/dokter/indarto-sigit","name":"dr. Sigit, Sp.P","description":"Sp.P"},{"@type":"ListItem","position":40,"url":"https://rsau-abdulrachman.id/dokter/dr-suhesti-sp-a","name":"dr. Suhesti, Sp.A","description":"Anak"},{"@type":"ListItem","position":41,"url":"https://rsau-abdulrachman.id/dokter/dr-syahbudi-sp-m","name":"dr. Syahbudi, Sp.M","description":"Sp.M"},{"@type":"ListItem","position":42,"url":"https://rsau-abdulrachman.id/dokter/dr-tasiya-ocvianty-sp-rad","name":"dr. Tasiya Ocvianty, Sp.RAD","description":"Sp.Rad"},{"@type":"ListItem","position":43,"url":"https://rsau-abdulrachman.id/dokter/dr-widyo-pramono-sp-n","name":"dr. Widyo Pramono, Sp.N","description":"Sp.S"},{"@type":"ListItem","position":44,"url":"https://rsau-abdulrachman.id/dokter/dr-yongki-sp-b-et","name":"dr. Yongki, Sp.B-ET","description":"Bedah"},{"@type":"ListItem","position":45,"url":"https://rsau-abdulrachman.id/dokter/pandu-azhar","name":"drg. Pandu Azhar","description":""}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://rsau-abdulrachman.id/"},{"@type":"ListItem","position":2,"name":"Dokter"}]}</script>
+  </head>
+  <body>
+    <div id="root"><div class="site-shell"><header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="/" aria-label="nav:beranda">
+            <span class="brand-logo" aria-hidden="true">
+                <img src="/assets/img/logo-rsau-40.png?v=1790378871" srcset="/assets/img/logo-rsau-40.png?v=1790378871 1x, /assets/img/logo-rsau-84.png?v=1790378903 2x" alt="" width="40" height="40" loading="eager">
+            </span>
+            <span class="brand-text">
+                <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                <span class="brand-name" data-i18n="footer:brand-name">RSAU dr. Abdulrachman Saleh</span>
+            </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="nav:beranda">
+            <a href="/" class="active" data-i18n="nav:beranda">Beranda</a>
+            <a href="/profil" class="" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" class="" data-i18n="nav:layanan">Layanan</a>
+            <a href="/dokter" class="" data-i18n="nav:dokter">Dokter</a>
+            <a href="/tarif" class="" data-i18n="nav:tarif">Tarif</a>
+            <a href="/berita" class="" data-i18n="nav:berita">Berita</a>
+            <a href="/kontak" class="" data-i18n="nav:kontak">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn search-btn" type="button" id="searchToggle" aria-label="Cari cepat (Ctrl+K)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            </button>
+            <a class="btn btn-gold btn-sm header-cta" href="/daftar" data-i18n="cta:daftar">Daftar Online</a>
+            <div class="theme-lang-bar" role="group" aria-label="Tema, bahasa, dan tampilan">
+                <div class="a11y-wrap">
+                    <button class="btn-theme btn-a11y" type="button" id="a11yToggle" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="a11yMenu"
+                            aria-label="Pengaturan tampilan: ukuran teks dan kontras"
+                            title="Pengaturan tampilan">
+                        <span class="a11y-glyph" aria-hidden="true">Aa</span>
+                    </button>
+                    <div class="a11y-menu" id="a11yMenu" role="group" aria-label="Pengaturan tampilan" hidden>
+                        <p class="a11y-title">Ukuran teks</p>
+                        <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                            <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                            <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                            <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+                        </div>
+                        <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                            <span>Kontras tinggi</span>
+                            <span class="a11y-switch" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-theme" type="button" id="themeToggle" aria-label="theme:toggle" title="theme:toggle">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
+                <div class="lang-wrap">
+                    <button class="btn-lang" type="button" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-label="lang:pilih" data-i18n="lang:pilih" style="position:relative">
+                        <span id="langLabel">ID</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="lang-menu" id="langMenu" role="menu" aria-label="Bahasa" hidden>
+                        <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                        <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                        <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                        <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                        <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                    </div>
+                </div>
+            </div>
+            <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile" hidden>
+        <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;padding:0 .2rem">
+            <button class="btn-theme" type="button" id="themeToggleMobile" aria-label="Ganti tema">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            </button>
+            <div class="lang-wrap" style="margin-left:auto">
+                <button class="btn-lang" type="button" id="langToggleMobile" aria-haspopup="true" aria-expanded="false" aria-controls="langMenuMobile" aria-label="Pilih bahasa" title="Pilih bahasa">
+                    <span id="langLabelMobile">ID</span>
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="lang-menu" id="langMenuMobile" role="menu" aria-label="Bahasa" hidden style="right:0;top:calc(100% + 6px);min-width:170px">
+                    <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                    <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                    <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                    <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                    <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="a11y-mobile" role="group" aria-label="Ukuran teks dan kontras">
+            <span class="a11y-label">Ukuran teks</span>
+            <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+            </div>
+            <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                <span>Kontras tinggi</span>
+                <span class="a11y-switch" aria-hidden="true"></span>
+            </button>
+        </div>
+        <a href="/">Beranda</a>
+        <a href="/profil">Profil</a>
+        <a href="/layanan">Layanan</a>
+        <a href="/status-layanan">Status Layanan</a>
+        <a href="/dokter">Direktori Dokter</a>
+        <a href="/jadwal-dokter">Jadwal Dokter</a>
+        <a href="/tarif">Tarif</a>
+        <a href="/estimasi-biaya">Estimasi Biaya</a>
+        <a href="/berita">Berita</a>
+        <a href="/galeri">Galeri</a>
+        <a href="/mutu/informasi">Mutu & Keselamatan</a>
+        <a href="/karier">Karier</a>
+        <a href="/unduhan#leaflet">Leaflet Edukasi</a>
+        <a href="/unduhan">Unduhan</a>
+        <a href="/kontak">Kontak</a>
+        <a class="mobile-menu-cta" href="/daftar">Daftar Online</a>
+    </nav>
+
+    <!-- Pencarian overlay -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+        <div class="search-box" role="dialog" aria-label="Pencarian">
+            <input type="search" id="searchInput" placeholder="Cari layanan, dokter, berita…" autocomplete="off" aria-label="Kata kunci pencarian">
+            <ul class="search-results" id="searchResults" role="listbox"></ul>
+            <p class="search-hint">Tekan Esc untuk menutup</p>
+        </div>
+    </div>
+</header></div><main id="main" tabindex="-1"><section class="page-hero">
+    <div class="container">
+        
+<nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+                <li>
+                        <a href="/">Beranda</a>
+                    </li>
+                <li>
+                        <span aria-current="page">Dokter</span>
+                    </li>
+            </ol>
+</nav>
+        <p class="kicker reveal">TIM MEDIS</p>
+        <h1 class="reveal" style="--d:.06s">Direktori Dokter</h1>
+        <p class="lead reveal" style="--d:.12s">Tim dokter spesialis RSAU. Nama &amp; jadwal bersifat indikatif — konfirmasi terakhir via WhatsApp resmi sebelum kunjungan.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="doctor-grid cols-3">
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/ardita-soeselo">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>Ardita Soeselo</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-ary-eko-arjuananto-sp-pd">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.avif 480w, /assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-480.webp 480w, /assets/img/opt/foto-dokter-dr-ary-eko-arjuananto-sp-pd-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-ary-eko-arjuananto-sp-pd.webp" alt="Foto dr. Ary Eko Arjunanto, Sp.PD" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>Ary Eko Arjunanto, Sp.P.D</h3>
+                <p class="doctor-spec">Sp.P.D</p>
+                                <p class="doctor-days">Rab · Kam</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/crispinus-adhi-suryo">
+                    <span class="doctor-avatar" aria-hidden="true">C</span>
+                <h3>Crispinus Adhi Suryo</h3>
+                <p class="doctor-spec">Sp.An</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/faida-susantinah">
+                    <span class="doctor-avatar" aria-hidden="true">F</span>
+                <h3>Faida Susantinah</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/kirby-saputra">
+                    <span class="doctor-avatar" aria-hidden="true">K</span>
+                <h3>Kirby Saputra</h3>
+                <p class="doctor-spec">Sp.An</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/muhammad-taufiqur-rahman">
+                    <span class="doctor-avatar" aria-hidden="true">M</span>
+                <h3>Muhammad taufiqur Rahman</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/wahyu-supriyanto">
+                    <span class="doctor-avatar" aria-hidden="true">W</span>
+                <h3>Wahyu Supriyanto</h3>
+                <p class="doctor-spec">Dokter Umum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-agung-supriyanto-sp-a">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>dr. Agung Supriyanto, Sp.A</h3>
+                <p class="doctor-spec">Sp.A</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-anwar-lewa-sp-bp-re-m-biomed">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>dr. Anwar Lewa, Sp. BP-RE, M.Biomed.</h3>
+                <p class="doctor-spec">Sp. BP-RE, M.Biomed.,</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-ardi-sp-jp">
+                    <span class="doctor-avatar photo" aria-hidden="true"><img decoding="async" loading="lazy" height="1000" width="800" alt="Foto dr. Ardi Yudha, Sp.JP" src="/assets/img/foto-dokter-dr-ardi-sp-jp.webp" style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%"></span>
+                <h3>dr. Ardi Yudha, Sp.JP</h3>
+                <p class="doctor-spec">Jantung</p>
+                                <p class="doctor-days">Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-ardi-sp-jp-fiha">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>dr. Ardi, Sp.JP., Fiha</h3>
+                <p class="doctor-spec">Sp.JP</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-arie-setyawan-sp-p-d-sp-p-d">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>dr. Arie Setyawan, Sp.P.D, Sp.P.D</h3>
+                <p class="doctor-spec">Sp.P.D</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-asnominanda-sp-tht-kl">
+                    <span class="doctor-avatar" aria-hidden="true">A</span>
+                <h3>dr. Asnominanda, Sp.THT-KL</h3>
+                <p class="doctor-spec">Sp.THT-KL</p>
+                                <p class="doctor-days">Rab · Sab</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-budiarsinta-sp-pa">
+                    <span class="doctor-avatar" aria-hidden="true">B</span>
+                <h3>dr. Budiarsinta, Sp.PA</h3>
+                <p class="doctor-spec">Sp.PA</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/cinantya-dwi-jayanti">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-480.avif 480w, /assets/img/opt/foto-dokter-cinantya-dwi-jayanti-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-cinantya-dwi-jayanti-480.webp 480w, /assets/img/opt/foto-dokter-cinantya-dwi-jayanti-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-cinantya-dwi-jayanti.webp" alt="Foto dr. Cinantya Dwi Jayanti, Sp.OG" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Cinantya Dwi Jayanti, Sp.OG</h3>
+                <p class="doctor-spec">Sp.OG</p>
+                                <p class="doctor-days">Sen · Sel · Rab · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dedi-purnomo">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dedi-purnomo-480.avif 480w, /assets/img/opt/foto-dokter-dedi-purnomo-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dedi-purnomo-480.webp 480w, /assets/img/opt/foto-dokter-dedi-purnomo-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dedi-purnomo.webp" alt="Foto dr. Dedi Purnomo, Sp.M" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Dedi Purnomo, Sp.M</h3>
+                <p class="doctor-spec">Mata</p>
+                                <p class="doctor-days">Sen · Sel · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-dedi-purnomo-sp-m">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dedi-purnomo-480.avif 480w, /assets/img/opt/foto-dokter-dedi-purnomo-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dedi-purnomo-480.webp 480w, /assets/img/opt/foto-dokter-dedi-purnomo-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dedi-purnomo.webp" alt="Foto dr. Dedi Purnomo, Sp.M" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Dedi Purnomo, Sp.M</h3>
+                <p class="doctor-spec">Sp.M</p><p class="doctor-days">Sen · Sel · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-dian-ariani-wirastuti-sp-pk">
+                    <span class="doctor-avatar" aria-hidden="true">D</span>
+                <h3>dr. Dian Ariani Wirastuti, Sp.PK</h3>
+                <p class="doctor-spec">Sp.PK</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-dian-mulyawarman-sp-m">
+                    <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-dian-mulyawarman-sp-m-480.avif 480w, /assets/img/opt/dr-dian-mulyawarman-sp-m-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-dian-mulyawarman-sp-m-480.webp 480w, /assets/img/opt/dr-dian-mulyawarman-sp-m-800.webp 800w" type="image/webp"><img sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-dian-mulyawarman-sp-m-480.webp 480w, /assets/img/opt/dr-dian-mulyawarman-sp-m-800.webp 800w" class="doctor-avatar photo" src="/assets/img/opt/dr-dian-mulyawarman-sp-m-800.webp" alt="Foto dr. Dian Mulyawarman, Sp.M" loading="lazy" decoding="async" width="800" height="1255"></picture>
+                <h3>dr. Dian Mulyawarman, Sp.M</h3>
+                <p class="doctor-spec">Sp.M</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-didik-kestito-sp-u">
+                    <span class="doctor-avatar" aria-hidden="true">D</span>
+                <h3>dr. Didik Kestito, Sp.U</h3>
+                <p class="doctor-spec">Urologi</p>
+                                <p class="doctor-days">Sel · Kam</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-eka-novita-sp-pa">
+                    <span class="doctor-avatar" aria-hidden="true">E</span>
+                <h3>dr. Eka Novita, Sp.PA</h3>
+                <p class="doctor-spec">Sp.PA</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-ferdik-sukma-wahyudin-sp-s">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-480.avif 480w, /assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-480.webp 480w, /assets/img/opt/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-ferdik-sukma-wahyudin-sp-s.webp" alt="Foto dr. Ferdik Sukma Wahyudin, Sp.S" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Ferdik Sukma Wahyudin, Sp.S</h3>
+                <p class="doctor-spec">Sp.S</p>
+                                <p class="doctor-days">Sen · Sel · Rab · Kam · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-ferry-lasemawati-sp-rad">
+                    <span class="doctor-avatar" aria-hidden="true">F</span>
+                <h3>dr. Ferry Lasemawati, Sp.RAD</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-gideon-ardhya-trinovianto-sp-b">
+                    <span class="doctor-avatar" aria-hidden="true">G</span>
+                <h3>dr. Gideon Ardhya Trinovianto, Sp.B</h3>
+                <p class="doctor-spec">Sp.B</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-hambrah-sri-atradewi">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-480.avif 480w, /assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-480.webp 480w, /assets/img/opt/foto-dokter-dr-hambrah-sri-atradewi-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-hambrah-sri-atradewi.webp" alt="Foto dr. Hambrah Sri Atradewi, Sp.A" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Hambrah Sri Atradewi</h3>
+                <p class="doctor-spec">Sp.A</p>
+                                <p class="doctor-days">Sen · Sel · Kam · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-hana-ayunda-dewayanti">
+                    <span class="doctor-avatar" aria-hidden="true">H</span>
+                <h3>dr. Hana Ayunda Dewayanti</h3>
+                <p class="doctor-spec"></p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-i-gede-vasmana-sp-kj">
+                    <span class="doctor-avatar" aria-hidden="true">I</span>
+                <h3>dr. I Gede Vasmana, Sp.KJ</h3>
+                <p class="doctor-spec">Kesehatan Jiwa</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-i-wayan-sumandyasa-sp-og">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-480.avif 480w, /assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-480.webp 480w, /assets/img/opt/foto-dokter-dr-i-wayan-sumandyasa-sp-og-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-i-wayan-sumandyasa-sp-og.webp" alt="Foto dr. I Wayan Sumandyasa, Sp.OG" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. I Wayan Sumandyasa, Sp.OG., M.I.Pol., M.A.R.S</h3>
+                <p class="doctor-spec">Sp.OG</p>
+                                <p class="doctor-days">Sen · Rab · Kam</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-indarto">
+                    <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-indarto-480.avif 480w, /assets/img/opt/dr-indarto-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-indarto-480.webp 480w, /assets/img/opt/dr-indarto-800.webp 800w" type="image/webp"><img sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/dr-indarto-480.webp 480w, /assets/img/opt/dr-indarto-800.webp 800w" class="doctor-avatar photo" src="/assets/img/opt/dr-indarto-800.webp" alt="Foto dr. Indarto" loading="lazy" decoding="async" width="800" height="1255"></picture>
+                <h3>dr. Indarto</h3>
+                <p class="doctor-spec">Anestesi</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-laras-hapsari-sp-kfr-sp-kp">
+                    <span class="doctor-avatar" aria-hidden="true">L</span>
+                <h3>dr. Laras Hapsari, Sp.KFR., Sp.KP</h3>
+                <p class="doctor-spec">Sp.KFR., Sp.KP</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-lea-ratna-lestari-sp-gk">
+                    <span class="doctor-avatar" aria-hidden="true">L</span>
+                <h3>dr. Lea Ratna Lestari, Sp.GK</h3>
+                <p class="doctor-spec">Sp.GK</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-muslim-thaher-sp-pd">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-480.avif 480w, /assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-480.webp 480w, /assets/img/opt/foto-dokter-dr-muslim-thaher-sp-pd-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-muslim-thaher-sp-pd.webp" alt="Foto dr. Muslim Thaher, Sp.PD" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Muslim Thaher, Sp.PD</h3>
+                <p class="doctor-spec">Sp.PD</p>
+                                <p class="doctor-days">Sen · Sel · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-nikolas-ardito-s-sp-rad-k-r-i">
+                    <span class="doctor-avatar" aria-hidden="true">N</span>
+                <h3>dr. Nikolas Ardito S, Sp.RAD., (K)R.I.</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-nunik-sp-mk">
+                    <span class="doctor-avatar" aria-hidden="true">N</span>
+                <h3>dr. Nunik, Sp.MK</h3>
+                <p class="doctor-spec">Sp.MK</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-randy-zainubun-sp-e-m">
+                    <span class="doctor-avatar" aria-hidden="true">R</span>
+                <h3>dr. Randy Zainubun, Sp.E.M</h3>
+                <p class="doctor-spec">Sp.E.M</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-richard-sibarani-sp-rad">
+                    <span class="doctor-avatar" aria-hidden="true">R</span>
+                <h3>dr. Richard Sibarani, Sp.RAD</h3>
+                <p class="doctor-spec">Sp.RAD</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-ruth-sp-m">
+                    <span class="doctor-avatar" aria-hidden="true">R</span>
+                <h3>dr. Ruth, Sp.M</h3>
+                <p class="doctor-spec">Mata</p>
+                                <p class="doctor-days">Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-sagitha-sp-ot">
+                    <span class="doctor-avatar" aria-hidden="true">S</span>
+                <h3>dr. Sagitha, Sp.OT</h3>
+                <p class="doctor-spec">Ortopedi</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/indarto-sigit">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-indarto-sigit-480.avif 480w, /assets/img/opt/foto-dokter-indarto-sigit-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-indarto-sigit-480.webp 480w, /assets/img/opt/foto-dokter-indarto-sigit-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-indarto-sigit.webp" alt="Foto dr. Indarto Sigit, Sp.P" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Sigit, Sp.P</h3>
+                <p class="doctor-spec">Sp.P</p>
+                                <p class="doctor-days">Sen · Rab · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-suhesti-sp-a">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-suhesti-sp-a-480.avif 480w, /assets/img/opt/foto-dokter-dr-suhesti-sp-a-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-suhesti-sp-a-480.webp 480w, /assets/img/opt/foto-dokter-dr-suhesti-sp-a-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-suhesti-sp-a.webp" alt="Foto dr. Suhesti, Sp.A" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Suhesti, Sp.A</h3>
+                <p class="doctor-spec">Anak</p>
+                                <p class="doctor-days">Rab</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-syahbudi-sp-m">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-480.avif 480w, /assets/img/opt/foto-dokter-dr-syahbudi-sp-m-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-syahbudi-sp-m-480.webp 480w, /assets/img/opt/foto-dokter-dr-syahbudi-sp-m-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-syahbudi-sp-m.webp" alt="Foto dr. Syahbudi Saleh, Sp.M" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Syahbudi, Sp.M</h3>
+                <p class="doctor-spec">Sp.M</p>
+                                <p class="doctor-days">Rab</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/dr-tasiya-ocvianty-sp-rad">
+                    <span class="doctor-avatar" aria-hidden="true">T</span>
+                <h3>dr. Tasiya Ocvianty, Sp.RAD</h3>
+                <p class="doctor-spec">Sp.Rad</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0s" href="/dokter/dr-widyo-pramono-sp-n">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-480.avif 480w, /assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-480.webp 480w, /assets/img/opt/foto-dokter-dr-widyo-pramono-sp-n-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-widyo-pramono-sp-n.webp" alt="Foto dr. Widyo Pramono, Sp.N" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Widyo Pramono, Sp.N</h3>
+                <p class="doctor-spec">Sp.S</p>
+                                <p class="doctor-days">Sen · Sel · Rab · Kam · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.07s" href="/dokter/dr-yongki-sp-b-et">
+                    <span class="doctor-avatar photo">
+        <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-480.avif 480w, /assets/img/opt/foto-dokter-dr-yongki-sp-b-et-800.avif 800w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/foto-dokter-dr-yongki-sp-b-et-480.webp 480w, /assets/img/opt/foto-dokter-dr-yongki-sp-b-et-800.webp 800w" type="image/webp"><img style="display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;border-radius:50%" sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" src="/assets/img/foto-dokter-dr-yongki-sp-b-et.webp" alt="Foto dr. Yongki, Sp.B-ET" loading="lazy" decoding="async" width="800" height="1000"></picture>
+    </span>
+                <h3>dr. Yongki, Sp.B-ET</h3>
+                <p class="doctor-spec">Bedah</p>
+                                <p class="doctor-days">Sen · Rab</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                        <a class="doctor-card reveal" style="--d:0.14s" href="/dokter/pandu-azhar">
+                    <span class="doctor-avatar" aria-hidden="true">D</span>
+                <h3>drg. Pandu Azhar</h3>
+                <p class="doctor-spec"></p>
+                                <p class="doctor-days">Sel · Rab · Kam · Jum</p>
+                                <span class="text-link-sm">Lihat detail →</span>
+            </a>
+                    </div>
+    </div>
+</section></main><div class="site-shell"><footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <img src="/assets/img/logo-rsau-64.png?v=1790378871" alt="" width="40" height="40" loading="lazy">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                    <span class="brand-name" data-i18n="footer:brand-name">RSAU Prof. dr. Abdulrachman Saleh</span>
+                </span>
+            </div>
+            <p data-i18n="footer:brand-desc">Rumah sakit TNI AU di Pancoran, Jakarta Selatan — layanan kesehatan bermutu bagi prajurit, keluarga, dan masyarakat umum.</p>
+            <p class="footer-note" data-i18n="footer:brand-desc" style="font-size:.8rem!important;opacity:.8">Sebagian layanan bersifat indikatif dan mengikuti kesiapan operasional serta ketentuan perizinan.</p>
+
+            <form class="footer-newsletter" method="post" action="/newsletter">
+                                <label class="kicker" for="footerEmail" data-i18n="footer:newsletter-label">NEWSLETTER</label>
+                <p data-i18n="footer:newsletter-desc">Info kesehatan & jadwal terbaru langsung ke email.</p>
+                <div class="newsletter-row">
+                    <input type="email" id="footerEmail" name="email" placeholder="email@anda.com" required maxlength="120" data-i18n="footer:email-placeholder">
+                    <button type="submit" class="btn btn-gold" aria-label="footer:newsletter-label" data-i18n="footer:subscribe">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+                        Berlangganan newsletter
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <nav class="footer-col" aria-label="footer:nav">
+            <p class="kicker" data-i18n="footer:nav">NAVIGASI</p>
+            <a href="/profil" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" data-i18n="nav:layanan">Layanan</a>
+        <a href="/status-layanan" data-i18n="nav:status">Status Layanan</a>
+            <a href="/dokter" data-i18n="nav:dokter">Direktori Dokter</a>
+            <a href="/jadwal-dokter" data-i18n="nav:jadwal">Jadwal Praktik</a>
+            <a href="/tarif" data-i18n="nav:tarif">Tarif</a>
+            <a href="/estimasi-biaya" data-i18n="nav:estimasi">Estimasi Biaya</a>
+            <a href="/daftar" data-i18n="nav:daftar">Pendaftaran Online</a>
+            <a href="/tiket" data-i18n="nav:tiket">Cek Tiket Antrean</a>
+            <a href="/reschedule" data-i18n="nav:reschedule">Reschedule Kunjungan</a>
+            <a href="/riwayat" data-i18n="nav:riwayat">Riwayat Kunjungan</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="footer:info">
+            <p class="kicker" data-i18n="footer:info">INFORMASI</p>
+            <a href="/berita" data-i18n="nav:berita">Berita & Pengumuman</a>
+            <a href="/galeri" data-i18n="nav:galeri">Galeri</a>
+            <a href="/mutu/informasi" data-i18n="nav:mutu">Mutu & Keselamatan Pasien</a>
+            <a href="/karier" data-i18n="nav:karier">Karier</a>
+            <a href="/unduhan#leaflet" data-i18n="nav:unduhan">Leaflet Edukasi</a>
+            <a href="/unduhan" data-i18n="nav:unduhan">Unduhan</a>
+            <a href="/kontak" data-i18n="nav:kontak">Kontak & Lokasi</a>
+            <a href="/pengaduan" data-i18n="nav:pengaduan">Pengaduan & Saran</a>
+            <a href="/newsletter/berhenti" data-i18n="nav:pengaduan">Berhenti Berlangganan</a>
+        </nav>
+    </div>
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p data-i18n="footer:copyright">© 2026 RSAU Prof. dr. Abdulrachman Saleh. Hak cipta dilindungi.</p>
+            <p><span data-i18n="footer:lokasi">Pancoran, Jakarta Selatan</span></p>
+                    </div>
+    </div>
+</footer></div></div>
+  </body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Estimasi Biaya &amp; Simulasi Penjamin — RSAU Prof. dr. Abdulrachman Saleh</title>
+    <meta name="description" content="Hitung perkiraan biaya layanan RSAU dari tarif resmi: pilih layanan, jumlah, lalu simulasikan penjamin umum, BPJS Kesehatan, atau asuransi rekanan.">
+    <meta name="theme-color" content="#f4f6fb" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/css/style.min.css" />
+
+    <!-- Tema terang sebagai default (pasien & keluarga lebih nyaman membaca),
+         tema gelap tetap tersedia lewat tombol tema. Preferensi pengguna
+         disimpan dengan kunci yang sama seperti main.js situs PHP. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rsau_theme");
+          // "dark" adalah satu-satunya nilai yang dipertahankan; nilai kosong
+          // atau rusak jatuh ke tema terang.
+          if (stored !== "dark") {
+            if (stored !== "light") localStorage.setItem("rsau_theme", "light");
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <script type="module" crossorigin src="/assets/index-BV0RZKqX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSa55iHg.css">
+      <link rel="canonical" href="https://rsau-abdulrachman.id/estimasi-biaya">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Estimasi Biaya &amp; Simulasi Penjamin — RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:description" content="Hitung perkiraan biaya layanan RSAU dari tarif resmi: pilih layanan, jumlah, lalu simulasikan penjamin umum, BPJS Kesehatan, atau asuransi rekanan.">
+    <meta property="og:url" content="https://rsau-abdulrachman.id/estimasi-biaya">
+    <meta property="og:image" content="https://rsau-abdulrachman.id/assets/img/gedung-hero-tanpa-teks.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://rsau-abdulrachman.id/"},{"@type":"ListItem","position":2,"name":"Tarif","item":"https://rsau-abdulrachman.id/tarif"},{"@type":"ListItem","position":3,"name":"Estimasi biaya"}]}</script>
+  </head>
+  <body>
+    <div id="root"><div class="site-shell"><header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="/" aria-label="nav:beranda">
+            <span class="brand-logo" aria-hidden="true">
+                <img src="/assets/img/logo-rsau-40.png?v=1790378871" srcset="/assets/img/logo-rsau-40.png?v=1790378871 1x, /assets/img/logo-rsau-84.png?v=1790378903 2x" alt="" width="40" height="40" loading="eager">
+            </span>
+            <span class="brand-text">
+                <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                <span class="brand-name" data-i18n="footer:brand-name">RSAU dr. Abdulrachman Saleh</span>
+            </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="nav:beranda">
+            <a href="/" class="active" data-i18n="nav:beranda">Beranda</a>
+            <a href="/profil" class="" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" class="" data-i18n="nav:layanan">Layanan</a>
+            <a href="/dokter" class="" data-i18n="nav:dokter">Dokter</a>
+            <a href="/tarif" class="" data-i18n="nav:tarif">Tarif</a>
+            <a href="/berita" class="" data-i18n="nav:berita">Berita</a>
+            <a href="/kontak" class="" data-i18n="nav:kontak">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn search-btn" type="button" id="searchToggle" aria-label="Cari cepat (Ctrl+K)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            </button>
+            <a class="btn btn-gold btn-sm header-cta" href="/daftar" data-i18n="cta:daftar">Daftar Online</a>
+            <div class="theme-lang-bar" role="group" aria-label="Tema, bahasa, dan tampilan">
+                <div class="a11y-wrap">
+                    <button class="btn-theme btn-a11y" type="button" id="a11yToggle" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="a11yMenu"
+                            aria-label="Pengaturan tampilan: ukuran teks dan kontras"
+                            title="Pengaturan tampilan">
+                        <span class="a11y-glyph" aria-hidden="true">Aa</span>
+                    </button>
+                    <div class="a11y-menu" id="a11yMenu" role="group" aria-label="Pengaturan tampilan" hidden>
+                        <p class="a11y-title">Ukuran teks</p>
+                        <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                            <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                            <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                            <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+                        </div>
+                        <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                            <span>Kontras tinggi</span>
+                            <span class="a11y-switch" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-theme" type="button" id="themeToggle" aria-label="theme:toggle" title="theme:toggle">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
+                <div class="lang-wrap">
+                    <button class="btn-lang" type="button" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-label="lang:pilih" data-i18n="lang:pilih" style="position:relative">
+                        <span id="langLabel">ID</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="lang-menu" id="langMenu" role="menu" aria-label="Bahasa" hidden>
+                        <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                        <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                        <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                        <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                        <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                    </div>
+                </div>
+            </div>
+            <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile" hidden>
+        <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;padding:0 .2rem">
+            <button class="btn-theme" type="button" id="themeToggleMobile" aria-label="Ganti tema">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            </button>
+            <div class="lang-wrap" style="margin-left:auto">
+                <button class="btn-lang" type="button" id="langToggleMobile" aria-haspopup="true" aria-expanded="false" aria-controls="langMenuMobile" aria-label="Pilih bahasa" title="Pilih bahasa">
+                    <span id="langLabelMobile">ID</span>
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="lang-menu" id="langMenuMobile" role="menu" aria-label="Bahasa" hidden style="right:0;top:calc(100% + 6px);min-width:170px">
+                    <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                    <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                    <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                    <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                    <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="a11y-mobile" role="group" aria-label="Ukuran teks dan kontras">
+            <span class="a11y-label">Ukuran teks</span>
+            <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+            </div>
+            <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                <span>Kontras tinggi</span>
+                <span class="a11y-switch" aria-hidden="true"></span>
+            </button>
+        </div>
+        <a href="/">Beranda</a>
+        <a href="/profil">Profil</a>
+        <a href="/layanan">Layanan</a>
+        <a href="/status-layanan">Status Layanan</a>
+        <a href="/dokter">Direktori Dokter</a>
+        <a href="/jadwal-dokter">Jadwal Dokter</a>
+        <a href="/tarif">Tarif</a>
+        <a href="/estimasi-biaya">Estimasi Biaya</a>
+        <a href="/berita">Berita</a>
+        <a href="/galeri">Galeri</a>
+        <a href="/mutu/informasi">Mutu & Keselamatan</a>
+        <a href="/karier">Karier</a>
+        <a href="/unduhan#leaflet">Leaflet Edukasi</a>
+        <a href="/unduhan">Unduhan</a>
+        <a href="/kontak">Kontak</a>
+        <a class="mobile-menu-cta" href="/daftar">Daftar Online</a>
+    </nav>
+
+    <!-- Pencarian overlay -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+        <div class="search-box" role="dialog" aria-label="Pencarian">
+            <input type="search" id="searchInput" placeholder="Cari layanan, dokter, berita…" autocomplete="off" aria-label="Kata kunci pencarian">
+            <ul class="search-results" id="searchResults" role="listbox"></ul>
+            <p class="search-hint">Tekan Esc untuk menutup</p>
+        </div>
+    </div>
+</header></div><main id="main" tabindex="-1"><section class="page-hero">
+    <div class="container">
+        
+<nav class="crumbs" aria-label="Breadcrumb">
+    <ol>
+                <li>
+                        <a href="/">Beranda</a>
+                    </li>
+                <li>
+                        <a href="/tarif">Tarif</a>
+                    </li>
+                <li>
+                        <span aria-current="page">Estimasi biaya</span>
+                    </li>
+            </ol>
+</nav>
+        <p class="kicker reveal">ESTIMASI BIAYA</p>
+        <h1 class="reveal" style="--d:.06s">Perkiraan biaya sebelum ke loket</h1>
+        <p class="lead reveal" style="--d:.12s">Pilih layanan yang Anda rencanakan, tentukan penjamin, lalu lihat rentang biaya yang perlu disiapkan. Semua angka memakai tarif indikatif rumah sakit.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <form class="estimator reveal" method="get" action="/estimasi-biaya#estimatorSummary" id="costEstimator" data-buffer="25" data-wa="6285286274337">
+            <div class="estimator-grid">
+                <div class="estimator-picker">
+                    <fieldset class="est-panel card">
+                        <legend>1. Pilih layanan atau tindakan</legend>
+                                                <div class="est-cat">
+                            <p class="est-cat-title">IGD</p>
+                                                                                    <div class="est-item" data-price="150000" data-bpjs="100" data-ins="100" data-name="Biaya Pelayanan IGD ringan">
+                                <input class="est-check" type="checkbox" name="item[]" value="11" id="tarif-11">
+                                <label class="est-item-body" for="tarif-11">
+                                    <span class="est-item-name">Biaya Pelayanan IGD ringan</span>
+                                                                        <span class="est-item-note">Tindakan lanjutan dihitung terpisah</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 150.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[11]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Biaya Pelayanan IGD ringan" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="350000" data-bpjs="100" data-ins="100" data-name="Biaya Pelayanan IGD sedang">
+                                <input class="est-check" type="checkbox" name="item[]" value="12" id="tarif-12">
+                                <label class="est-item-body" for="tarif-12">
+                                    <span class="est-item-name">Biaya Pelayanan IGD sedang</span>
+                                                                        <span class="est-item-note">Termasuk monitoring dasar</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 350.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[12]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Biaya Pelayanan IGD sedang" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                    </div>
+                                                <div class="est-cat">
+                            <p class="est-cat-title">Penunjang</p>
+                                                                                    <div class="est-item" data-price="120000" data-bpjs="100" data-ins="100" data-name="Pemeriksaan Darah Lengkap">
+                                <input class="est-check" type="checkbox" name="item[]" value="5" id="tarif-5">
+                                <label class="est-item-body" for="tarif-5">
+                                    <span class="est-item-name">Pemeriksaan Darah Lengkap</span>
+                                                                        <span class="est-item-note">Hb, leukosit, trombosit, LED</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 120.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[5]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Pemeriksaan Darah Lengkap" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="175000" data-bpjs="100" data-ins="100" data-name="Rontgen Dada">
+                                <input class="est-check" type="checkbox" name="item[]" value="6" id="tarif-6">
+                                <label class="est-item-body" for="tarif-6">
+                                    <span class="est-item-name">Rontgen Dada</span>
+                                                                        <span class="est-item-note">PA dan lateral</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 175.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[6]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Rontgen Dada" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="275000" data-bpjs="100" data-ins="100" data-name="USG Abdomen">
+                                <input class="est-check" type="checkbox" name="item[]" value="7" id="tarif-7">
+                                <label class="est-item-body" for="tarif-7">
+                                    <span class="est-item-name">USG Abdomen</span>
+                                                                        <span class="est-item-note">Termasuk foto dan hasil dokter radiologi</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 275.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[7]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk USG Abdomen" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                    </div>
+                                                <div class="est-cat">
+                            <p class="est-cat-title">Rawat Inap</p>
+                                                                                    <div class="est-item" data-price="950000" data-bpjs="37" data-ins="100" data-name="Kamar Kelas I / malam">
+                                <input class="est-check" type="checkbox" name="item[]" value="10" id="tarif-10">
+                                <label class="est-item-body" for="tarif-10">
+                                    <span class="est-item-name">Kamar Kelas I / malam</span>
+                                                                        <span class="est-item-note">AC, kamar mandi dalam</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 950.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[10]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Kamar Kelas I / malam" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="600000" data-bpjs="58" data-ins="100" data-name="Kamar Kelas II / malam">
+                                <input class="est-check" type="checkbox" name="item[]" value="9" id="tarif-9">
+                                <label class="est-item-body" for="tarif-9">
+                                    <span class="est-item-name">Kamar Kelas II / malam</span>
+                                                                        <span class="est-item-note">Per tempat tidur</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 600.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[9]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Kamar Kelas II / malam" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="350000" data-bpjs="100" data-ins="100" data-name="Kamar Kelas III / malam">
+                                <input class="est-check" type="checkbox" name="item[]" value="8" id="tarif-8">
+                                <label class="est-item-body" for="tarif-8">
+                                    <span class="est-item-name">Kamar Kelas III / malam</span>
+                                                                        <span class="est-item-note">Per tempat tidur</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 350.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[8]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Kamar Kelas III / malam" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                    </div>
+                                                <div class="est-cat">
+                            <p class="est-cat-title">Rawat Jalan</p>
+                                                                                    <div class="est-item" data-price="150000" data-bpjs="100" data-ins="100" data-name="Konsultasi Dokter Spesialis">
+                                <input class="est-check" type="checkbox" name="item[]" value="2" id="tarif-2">
+                                <label class="est-item-body" for="tarif-2">
+                                    <span class="est-item-name">Konsultasi Dokter Spesialis</span>
+                                                                        <span class="est-item-note">Belum termasuk tindakan</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 150.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[2]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Konsultasi Dokter Spesialis" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="750000" data-bpjs="0" data-ins="0" data-name="Medical Check-Up Dasar">
+                                <input class="est-check" type="checkbox" name="item[]" value="3" id="tarif-3">
+                                <label class="est-item-body" for="tarif-3">
+                                    <span class="est-item-name">Medical Check-Up Dasar</span>
+                                                                        <span class="est-item-note">Fisik, lab dasar, rontgen, EKG</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 750.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[3]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Medical Check-Up Dasar" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="1750000" data-bpjs="0" data-ins="0" data-name="Medical Check-Up Lanjutan">
+                                <input class="est-check" type="checkbox" name="item[]" value="4" id="tarif-4">
+                                <label class="est-item-body" for="tarif-4">
+                                    <span class="est-item-name">Medical Check-Up Lanjutan</span>
+                                                                        <span class="est-item-note">MCU dasar + USG + treadmill</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 1.750.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[4]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Medical Check-Up Lanjutan" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                                                    <div class="est-item" data-price="25000" data-bpjs="100" data-ins="100" data-name="Pendaftaran Rawat Jalan Umum">
+                                <input class="est-check" type="checkbox" name="item[]" value="1" id="tarif-1">
+                                <label class="est-item-body" for="tarif-1">
+                                    <span class="est-item-name">Pendaftaran Rawat Jalan Umum</span>
+                                                                        <span class="est-item-note">Sudah termasuk berkas rekam medis</span>
+                                                                    </label>
+                                <span class="est-item-price">Rp 25.000</span>
+                                <span class="est-qty">
+                                    <input class="est-qty-input" type="number" name="qty[1]" value="1" min="1" max="30" step="1" inputmode="numeric" aria-label="Jumlah untuk Pendaftaran Rawat Jalan Umum" disabled>
+                                    <span class="est-qty-unit" aria-hidden="true">×</span>
+                                </span>
+                            </div>
+                                                    </div>
+                                                <p class="hint est-hint">Jumlah dipakai untuk layanan berulang, misalnya jumlah malam rawat inap.</p>
+                    </fieldset>
+
+                    <fieldset class="est-panel card">
+                        <legend>2. Penjamin</legend>
+                        <div class="est-payers">
+                                                        <label class="est-payer">
+                                <input type="radio" name="penjamin" value="umum" checked data-est-payer="" data-label="Umum / bayar sendiri" data-note="Seluruh tarif dibayar sendiri. Angka di bawah adalah tarif indikatif rumah sakit, belum termasuk obat dan bahan medis habis pakai." data-short="Umum">
+                                <span class="est-payer-body">
+                                    <span class="est-payer-name">Umum / bayar sendiri</span>
+                                    <span class="est-payer-note">Bayar sendiri</span>
+                                </span>
+                            </label>
+                                                        <label class="est-payer">
+                                <input type="radio" name="penjamin" value="bpjs" data-est-payer="" data-label="BPJS Kesehatan (JKN)" data-note="Peserta JKN aktif dengan rujukan berjenjang dan indikasi medis. Klaim riil memakai paket INA-CBG, bukan tarif umum; naik kelas perawatan dan layanan di luar jaminan tetap dibayar sendiri." data-short="BPJS">
+                                <span class="est-payer-body">
+                                    <span class="est-payer-name">BPJS Kesehatan (JKN)</span>
+                                    <span class="est-payer-note">Simulasi tanggungan</span>
+                                </span>
+                            </label>
+                                                        <label class="est-payer">
+                                <input type="radio" name="penjamin" value="asuransi" data-est-payer="" data-label="Asuransi rekanan" data-note="Persentase tanggungan mengikuti polis masing-masing penjamin. Verifikasi kartu dan surat jaminan di loket sebelum tindakan." data-short="Asuransi">
+                                <span class="est-payer-body">
+                                    <span class="est-payer-name">Asuransi rekanan</span>
+                                    <span class="est-payer-note">Simulasi tanggungan</span>
+                                </span>
+                            </label>
+                                                    </div>
+                        <p class="hint">Status kepesertaan dan surat jaminan diverifikasi petugas loket sebelum tindakan.</p>
+                    </fieldset>
+
+                    <button type="submit" class="btn btn-outline btn-block">Hitung estimasi</button>
+                </div>
+
+                <aside class="estimator-summary card" id="estimatorSummary">
+                    <p class="kicker">RINGKASAN</p>
+                    <p class="est-empty" id="estEmpty">Belum ada layanan dipilih. Centang layanan di sebelah kiri untuk melihat perkiraan biaya.</p>
+
+                    <div id="estResult" aria-live="polite" hidden>
+                        <p class="est-payer-tag">Penjamin: <strong id="estPayerLabel">Umum / bayar sendiri</strong></p>
+
+                        <dl class="est-totals">
+                            <div>
+                                <dt>Total tarif terpilih</dt>
+                                <dd id="estTotal">Rp 0</dd>
+                            </div>
+                            <div>
+                                <dt>Ditanggung penjamin</dt>
+                                <dd id="estCovered">—</dd>
+                            </div>
+                        </dl>
+
+                        <p class="est-self-label">Perkiraan biaya sendiri</p>
+                        <p class="est-self" id="estSelf">
+                                                            Rp 0                                                    </p>
+                        <p class="hint" id="estBufferNote">Rentang atas memperhitungkan obat, bahan medis habis pakai, dan tindakan tambahan hingga 25%.</p>
+
+                        <p class="est-payer-note" id="estPayerNote">Seluruh tarif dibayar sendiri. Angka di bawah adalah tarif indikatif rumah sakit, belum termasuk obat dan bahan medis habis pakai.</p>
+
+                        <ul class="est-lines" id="estLines">
+                                                    </ul>
+
+                        <div class="est-actions">
+                            <button type="button" class="btn btn-outline btn-sm" id="estCopy">Salin ringkasan</button>
+                            <a class="btn btn-gold btn-sm" id="estWa" href="https://wa.me/6285286274337?text=Halo%20RSAU%2C%20saya%20ingin%20menanyakan%20estimasi%20biaya%20layanan." target="_blank" rel="noopener">Tanya via WhatsApp</a>
+                        </div>
+                        <p class="hint">Estimasi bukan penawaran resmi. Tagihan akhir mengikuti tindakan yang dilakukan dokter dan verifikasi penjamin.</p>
+                    </div>
+
+                    <hr class="est-divider">
+                    <p class="hint">Ingin melihat seluruh daftar tarif? <a href="/tarif">Buka halaman tarif</a>, atau <a href="/daftar">daftar online</a> untuk memesan antrean.</p>
+                </aside>
+            </div>
+        </form>
+    </div>
+</section></main><div class="site-shell"><footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <img src="/assets/img/logo-rsau-64.png?v=1790378871" alt="" width="40" height="40" loading="lazy">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                    <span class="brand-name" data-i18n="footer:brand-name">RSAU Prof. dr. Abdulrachman Saleh</span>
+                </span>
+            </div>
+            <p data-i18n="footer:brand-desc">Rumah sakit TNI AU di Pancoran, Jakarta Selatan — layanan kesehatan bermutu bagi prajurit, keluarga, dan masyarakat umum.</p>
+            <p class="footer-note" data-i18n="footer:brand-desc" style="font-size:.8rem!important;opacity:.8">Sebagian layanan bersifat indikatif dan mengikuti kesiapan operasional serta ketentuan perizinan.</p>
+
+            <form class="footer-newsletter" method="post" action="/newsletter">
+                                <label class="kicker" for="footerEmail" data-i18n="footer:newsletter-label">NEWSLETTER</label>
+                <p data-i18n="footer:newsletter-desc">Info kesehatan & jadwal terbaru langsung ke email.</p>
+                <div class="newsletter-row">
+                    <input type="email" id="footerEmail" name="email" placeholder="email@anda.com" required maxlength="120" data-i18n="footer:email-placeholder">
+                    <button type="submit" class="btn btn-gold" aria-label="footer:newsletter-label" data-i18n="footer:subscribe">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+                        Berlangganan newsletter
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <nav class="footer-col" aria-label="footer:nav">
+            <p class="kicker" data-i18n="footer:nav">NAVIGASI</p>
+            <a href="/profil" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" data-i18n="nav:layanan">Layanan</a>
+        <a href="/status-layanan" data-i18n="nav:status">Status Layanan</a>
+            <a href="/dokter" data-i18n="nav:dokter">Direktori Dokter</a>
+            <a href="/jadwal-dokter" data-i18n="nav:jadwal">Jadwal Praktik</a>
+            <a href="/tarif" data-i18n="nav:tarif">Tarif</a>
+            <a href="/estimasi-biaya" data-i18n="nav:estimasi">Estimasi Biaya</a>
+            <a href="/daftar" data-i18n="nav:daftar">Pendaftaran Online</a>
+            <a href="/tiket" data-i18n="nav:tiket">Cek Tiket Antrean</a>
+            <a href="/reschedule" data-i18n="nav:reschedule">Reschedule Kunjungan</a>
+            <a href="/riwayat" data-i18n="nav:riwayat">Riwayat Kunjungan</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="footer:info">
+            <p class="kicker" data-i18n="footer:info">INFORMASI</p>
+            <a href="/berita" data-i18n="nav:berita">Berita & Pengumuman</a>
+            <a href="/galeri" data-i18n="nav:galeri">Galeri</a>
+            <a href="/mutu/informasi" data-i18n="nav:mutu">Mutu & Keselamatan Pasien</a>
+            <a href="/karier" data-i18n="nav:karier">Karier</a>
+            <a href="/unduhan#leaflet" data-i18n="nav:unduhan">Leaflet Edukasi</a>
+            <a href="/unduhan" data-i18n="nav:unduhan">Unduhan</a>
+            <a href="/kontak" data-i18n="nav:kontak">Kontak & Lokasi</a>
+            <a href="/pengaduan" data-i18n="nav:pengaduan">Pengaduan & Saran</a>
+            <a href="/newsletter/berhenti" data-i18n="nav:pengaduan">Berhenti Berlangganan</a>
+        </nav>
+    </div>
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p data-i18n="footer:copyright">© 2026 RSAU Prof. dr. Abdulrachman Saleh. Hak cipta dilindungi.</p>
+            <p><span data-i18n="footer:lokasi">Pancoran, Jakarta Selatan</span></p>
+                    </div>
+    </div>
+</footer></div></div>
+  </body>
+</html>

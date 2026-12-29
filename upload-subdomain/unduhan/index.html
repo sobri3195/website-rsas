@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Unduhan — RSAU Prof. dr. Abdulrachman Saleh</title>
+    <meta name="description" content="Formulir, dokumen layanan, dan leaflet edukasi kesehatan RSAU.">
+    <meta name="theme-color" content="#f4f6fb" />
+    <link rel="icon" href="/assets/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/plus-jakarta-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/css/style.min.css" />
+
+    <!-- Tema terang sebagai default (pasien & keluarga lebih nyaman membaca),
+         tema gelap tetap tersedia lewat tombol tema. Preferensi pengguna
+         disimpan dengan kunci yang sama seperti main.js situs PHP. -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rsau_theme");
+          // "dark" adalah satu-satunya nilai yang dipertahankan; nilai kosong
+          // atau rusak jatuh ke tema terang.
+          if (stored !== "dark") {
+            if (stored !== "light") localStorage.setItem("rsau_theme", "light");
+            document.documentElement.setAttribute("data-theme", "light");
+          }
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+    <script type="module" crossorigin src="/assets/index-BV0RZKqX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BSa55iHg.css">
+      <link rel="canonical" href="https://rsau-abdulrachman.id/unduhan">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:title" content="Unduhan — RSAU Prof. dr. Abdulrachman Saleh">
+    <meta property="og:description" content="Formulir, dokumen layanan, dan leaflet edukasi kesehatan RSAU.">
+    <meta property="og:url" content="https://rsau-abdulrachman.id/unduhan">
+    <meta property="og:image" content="https://rsau-abdulrachman.id/assets/img/gedung-hero-tanpa-teks.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body>
+    <div id="root"><div class="site-shell"><header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+        <a class="brand" href="/" aria-label="nav:beranda">
+            <span class="brand-logo" aria-hidden="true">
+                <img src="/assets/img/logo-rsau-40.png?v=1790378871" srcset="/assets/img/logo-rsau-40.png?v=1790378871 1x, /assets/img/logo-rsau-84.png?v=1790378903 2x" alt="" width="40" height="40" loading="eager">
+            </span>
+            <span class="brand-text">
+                <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                <span class="brand-name" data-i18n="footer:brand-name">RSAU dr. Abdulrachman Saleh</span>
+            </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="nav:beranda">
+            <a href="/" class="active" data-i18n="nav:beranda">Beranda</a>
+            <a href="/profil" class="" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" class="" data-i18n="nav:layanan">Layanan</a>
+            <a href="/dokter" class="" data-i18n="nav:dokter">Dokter</a>
+            <a href="/tarif" class="" data-i18n="nav:tarif">Tarif</a>
+            <a href="/berita" class="" data-i18n="nav:berita">Berita</a>
+            <a href="/kontak" class="" data-i18n="nav:kontak">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn search-btn" type="button" id="searchToggle" aria-label="Cari cepat (Ctrl+K)">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            </button>
+            <a class="btn btn-gold btn-sm header-cta" href="/daftar" data-i18n="cta:daftar">Daftar Online</a>
+            <div class="theme-lang-bar" role="group" aria-label="Tema, bahasa, dan tampilan">
+                <div class="a11y-wrap">
+                    <button class="btn-theme btn-a11y" type="button" id="a11yToggle" aria-haspopup="true"
+                            aria-expanded="false" aria-controls="a11yMenu"
+                            aria-label="Pengaturan tampilan: ukuran teks dan kontras"
+                            title="Pengaturan tampilan">
+                        <span class="a11y-glyph" aria-hidden="true">Aa</span>
+                    </button>
+                    <div class="a11y-menu" id="a11yMenu" role="group" aria-label="Pengaturan tampilan" hidden>
+                        <p class="a11y-title">Ukuran teks</p>
+                        <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                            <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                            <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                            <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+                        </div>
+                        <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                            <span>Kontras tinggi</span>
+                            <span class="a11y-switch" aria-hidden="true"></span>
+                        </button>
+                    </div>
+                </div>
+                <button class="btn-theme" type="button" id="themeToggle" aria-label="theme:toggle" title="theme:toggle">
+                    <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+                </button>
+                <div class="lang-wrap">
+                    <button class="btn-lang" type="button" id="langToggle" aria-haspopup="true" aria-expanded="false" aria-label="lang:pilih" data-i18n="lang:pilih" style="position:relative">
+                        <span id="langLabel">ID</span>
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="lang-menu" id="langMenu" role="menu" aria-label="Bahasa" hidden>
+                        <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                        <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                        <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                        <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                        <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                    </div>
+                </div>
+            </div>
+            <button class="icon-btn menu-btn" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileMenu">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Menu mobile" hidden>
+        <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;padding:0 .2rem">
+            <button class="btn-theme" type="button" id="themeToggleMobile" aria-label="Ganti tema">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            </button>
+            <div class="lang-wrap" style="margin-left:auto">
+                <button class="btn-lang" type="button" id="langToggleMobile" aria-haspopup="true" aria-expanded="false" aria-controls="langMenuMobile" aria-label="Pilih bahasa" title="Pilih bahasa">
+                    <span id="langLabelMobile">ID</span>
+                    <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+                <div class="lang-menu" id="langMenuMobile" role="menu" aria-label="Bahasa" hidden style="right:0;top:calc(100% + 6px);min-width:170px">
+                    <button type="button" role="menuitem" data-lang="id" class="active">Bahasa Indonesia <span class="lang-tag">ID</span></button>
+                    <button type="button" role="menuitem" data-lang="en">English <span class="lang-tag">EN</span></button>
+                    <button type="button" role="menuitem" data-lang="ms">Bahasa Melayu <span class="lang-tag">MS</span></button>
+                    <button type="button" role="menuitem" data-lang="ja">日本語 <span class="lang-tag">JA</span></button>
+                    <button type="button" role="menuitem" data-lang="ar">العربية <span class="lang-tag">AR</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="a11y-mobile" role="group" aria-label="Ukuran teks dan kontras">
+            <span class="a11y-label">Ukuran teks</span>
+            <div class="a11y-sizes" role="group" aria-label="Ukuran teks">
+                <button type="button" data-font="sm" aria-pressed="false">Kecil</button>
+                <button type="button" data-font="md" aria-pressed="false">Sedang</button>
+                <button type="button" data-font="lg" aria-pressed="false">Besar</button>
+            </div>
+            <button type="button" class="a11y-contrast" data-contrast aria-pressed="false">
+                <span>Kontras tinggi</span>
+                <span class="a11y-switch" aria-hidden="true"></span>
+            </button>
+        </div>
+        <a href="/">Beranda</a>
+        <a href="/profil">Profil</a>
+        <a href="/layanan">Layanan</a>
+        <a href="/status-layanan">Status Layanan</a>
+        <a href="/dokter">Direktori Dokter</a>
+        <a href="/jadwal-dokter">Jadwal Dokter</a>
+        <a href="/tarif">Tarif</a>
+        <a href="/estimasi-biaya">Estimasi Biaya</a>
+        <a href="/berita">Berita</a>
+        <a href="/galeri">Galeri</a>
+        <a href="/mutu/informasi">Mutu & Keselamatan</a>
+        <a href="/karier">Karier</a>
+        <a href="/unduhan#leaflet">Leaflet Edukasi</a>
+        <a href="/unduhan">Unduhan</a>
+        <a href="/kontak">Kontak</a>
+        <a class="mobile-menu-cta" href="/daftar">Daftar Online</a>
+    </nav>
+
+    <!-- Pencarian overlay -->
+    <div class="search-overlay" id="searchOverlay" hidden>
+        <div class="search-box" role="dialog" aria-label="Pencarian">
+            <input type="search" id="searchInput" placeholder="Cari layanan, dokter, berita…" autocomplete="off" aria-label="Kata kunci pencarian">
+            <ul class="search-results" id="searchResults" role="listbox"></ul>
+            <p class="search-hint">Tekan Esc untuk menutup</p>
+        </div>
+    </div>
+</header></div><main id="main" tabindex="-1"><section class="page-hero">
+    <div class="container">
+        <p class="kicker reveal">FORMULIR &amp; DOKUMEN</p>
+        <h1 class="reveal" style="--d:.06s">Unduhan layanan</h1>
+        <p class="lead reveal" style="--d:.12s">Formulir dan dokumen resmi RSAU yang dapat diunduh gratis.</p>
+    </div>
+</section>
+
+<section class="section form-center" id="formulir" aria-labelledby="form-center-title">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="kicker">FORMULIR PRATERISI</p>
+                <h2 id="form-center-title">Isi di layar, cetak sebelum ke loket</h2>
+                <p class="muted">Lengkapi formulir dari rumah, lalu cetak atau simpan sebagai PDF. Isian tidak dikirim ke server —
+                    data hanya tersimpan di browser ini sampai Anda menghapusnya.</p>
+            </div>
+        </div>
+
+        <div class="card-grid form-choice" id="formChoice">
+            <article class="service-card">
+                <div class="service-ico" aria-hidden="true">🩺</div>
+                <h3>Surat Keterangan Sehat</h3>
+                <p>Untuk melamar kerja, sekolah, beasiswa, atau keperluan olahraga.</p>
+                <p class="muted small">± 3 menit mengisi</p>
+                <button type="button" class="btn btn-gold btn-sm" data-form-open="sehat" aria-controls="formBuilder">Isi formulir</button>
+            </article>
+            <article class="service-card">
+                <div class="service-ico" aria-hidden="true">🧪</div>
+                <h3>Pendaftaran MCU</h3>
+                <p>Pemeriksaan kesehatan berkala untuk perorangan maupun perusahaan.</p>
+                <p class="muted small">± 4 menit mengisi</p>
+                <button type="button" class="btn btn-gold btn-sm" data-form-open="mcu" aria-controls="formBuilder">Isi formulir</button>
+            </article>
+            <article class="service-card">
+                <div class="service-ico" aria-hidden="true">✍️</div>
+                <h3>Persetujuan Tindakan</h3>
+                <p>Informed consent yang bisa dibaca dan diisi bersama keluarga.</p>
+                <p class="muted small">± 4 menit mengisi</p>
+                <button type="button" class="btn btn-gold btn-sm" data-form-open="persetujuan" aria-controls="formBuilder">Isi formulir</button>
+            </article>
+        </div>
+
+        <noscript><p class="muted small">Formulir isi layar memerlukan JavaScript. Silakan minta formulir cetak di loket pendaftaran.</p></noscript>
+
+        <div class="form-builder" id="formBuilder" hidden>
+            <div class="form-builder-head">
+                <div>
+                    <p class="kicker">FORMULIR</p>
+                    <h3 id="formBuilderTitle">Surat Keterangan Sehat</h3>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" data-form-close="">Tutup</button>
+            </div>
+
+            <div class="form-builder-grid">
+                <div>
+                    <form class="form-card praterisi-form" data-praterisi="sehat" data-title="Formulir Permintaan Surat Keterangan Sehat" data-sub="Diajukan oleh pasien atau keluarga untuk keperluan administratif." data-statement="Saya mengajukan permohonan penerbitan Surat Keterangan Sehat dan menyatakan data di atas benar. Saya bersedia mengikuti pemeriksaan yang diperlukan petugas untuk menerbitkan surat tersebut." hidden>
+                        <div class="praterisi-fields">
+                            <div class="field"><label for="sehat-nama">Nama lengkap <span class="req" aria-hidden="true">*</span></label><input id="sehat-nama" name="nama" data-print="Nama lengkap" required autocomplete="name" maxlength="80" type="text"></div>                            <div class="field"><label for="sehat-nik">NIK <span class="req" aria-hidden="true">*</span></label><input id="sehat-nik" name="nik" data-print="NIK" required inputmode="numeric" pattern="[0-9]{16}" maxlength="16" type="text"></div>                            <div class="field"><label for="sehat-ttl">Tanggal lahir <span class="req" aria-hidden="true">*</span></label><input id="sehat-ttl" name="ttl" data-print="Tanggal lahir" required type="date" data-date=""></div>                            <div class="field"><label for="sehat-gender">Jenis kelamin <span class="req" aria-hidden="true">*</span></label><select id="sehat-gender" name="gender" data-print="Jenis kelamin" required><option value="">Pilih…</option><option value="Laki-laki">Laki-laki</option><option value="Perempuan">Perempuan</option></select></div>                            <div class="field field-wide"><label for="sehat-alamat">Alamat <span class="req" aria-hidden="true">*</span></label><textarea rows="3" id="sehat-alamat" name="alamat" data-print="Alamat" required autocomplete="street-address" maxlength="200"></textarea></div>                            <div class="field"><label for="sehat-pekerjaan">Pekerjaan</label><input id="sehat-pekerjaan" name="pekerjaan" data-print="Pekerjaan" maxlength="60" type="text"></div>                            <div class="field"><label for="sehat-instansi">Instansi / sekolah</label><input id="sehat-instansi" name="instansi" data-print="Instansi / sekolah" maxlength="80" type="text"></div>                            <div class="field"><label for="sehat-keperluan">Keperluan <span class="req" aria-hidden="true">*</span></label><select id="sehat-keperluan" name="keperluan" data-print="Keperluan" required><option value="">Pilih…</option><option value="Melamar pekerjaan">Melamar pekerjaan</option><option value="Pendidikan">Pendidikan</option><option value="Beasiswa">Beasiswa</option><option value="Olahraga">Olahraga</option><option value="Lainnya">Lainnya</option></select></div>                            <div class="field"><label for="sehat-tanggal">Tanggal pemeriksaan <span class="req" aria-hidden="true">*</span></label><input id="sehat-tanggal" name="tanggal" data-print="Tanggal pemeriksaan" required type="date" data-date=""></div>                        </div>
+                        <div class="praterisi-actions">
+                            <button type="button" class="btn btn-ghost btn-sm" data-praterisi-reset="">Kosongkan isian</button>
+                        </div>
+                    </form>
+
+                    <form class="form-card praterisi-form" data-praterisi="mcu" data-title="Formulir Pendaftaran Medical Check-Up (MCU)" data-sub="Daftar awal MCU perorangan maupun perusahaan." data-statement="Saya mendaftar untuk pemeriksaan kesehatan (MCU) sesuai paket yang dipilih dan menyatakan data di atas benar. Saya akan mengikuti persiapan serta arahan petugas pada hari pemeriksaan." hidden>
+                        <div class="praterisi-fields">
+                            <div class="field"><label for="mcu-nama">Nama lengkap <span class="req" aria-hidden="true">*</span></label><input id="mcu-nama" name="nama" data-print="Nama lengkap" required autocomplete="name" maxlength="80" type="text"></div>                            <div class="field"><label for="mcu-nik">NIK <span class="req" aria-hidden="true">*</span></label><input id="mcu-nik" name="nik" data-print="NIK" required inputmode="numeric" pattern="[0-9]{16}" maxlength="16" type="text"></div>                            <div class="field"><label for="mcu-ttl">Tanggal lahir <span class="req" aria-hidden="true">*</span></label><input id="mcu-ttl" name="ttl" data-print="Tanggal lahir" required type="date" data-date=""></div>                            <div class="field"><label for="mcu-gender">Jenis kelamin <span class="req" aria-hidden="true">*</span></label><select id="mcu-gender" name="gender" data-print="Jenis kelamin" required><option value="">Pilih…</option><option value="Laki-laki">Laki-laki</option><option value="Perempuan">Perempuan</option></select></div>                            <div class="field"><label for="mcu-telepon">No. WhatsApp <span class="req" aria-hidden="true">*</span></label><input id="mcu-telepon" name="telepon" data-print="No. WhatsApp" required placeholder="081234567890" autocomplete="tel" inputmode="tel" maxlength="20" type="tel"></div>                            <div class="field field-wide"><label for="mcu-alamat">Alamat <span class="req" aria-hidden="true">*</span></label><textarea rows="3" id="mcu-alamat" name="alamat" data-print="Alamat" required autocomplete="street-address" maxlength="200"></textarea></div>                            <div class="field"><label for="mcu-instansi">Perusahaan / instansi</label><input id="mcu-instansi" name="instansi" data-print="Perusahaan / instansi" maxlength="80" type="text"></div>                            <div class="field"><label for="mcu-jabatan">Jabatan</label><input id="mcu-jabatan" name="jabatan" data-print="Jabatan" maxlength="60" type="text"></div>                            <div class="field"><label for="mcu-paket">Paket MCU <span class="req" aria-hidden="true">*</span></label><select id="mcu-paket" name="paket" data-print="Paket MCU" required><option value="">Pilih…</option><option value="Dasar">Dasar</option><option value="Lanjutan">Lanjutan</option><option value="Khusus">Khusus</option></select></div>                            <div class="field"><label for="mcu-tanggal">Rencana tanggal MCU <span class="req" aria-hidden="true">*</span></label><input id="mcu-tanggal" name="tanggal" data-print="Rencana tanggal MCU" required type="date" data-date=""></div>                            <div class="field"><label for="mcu-penjamin">Penjamin <span class="req" aria-hidden="true">*</span></label><select id="mcu-penjamin" name="penjamin" data-print="Penjamin" required><option value="">Pilih…</option><option value="Umum">Umum</option><option value="Perusahaan">Perusahaan</option><option value="Asuransi">Asuransi</option></select></div>                            <div class="field field-wide"><label for="mcu-catatan">Catatan kesehatan / permintaan khusus</label><textarea rows="3" id="mcu-catatan" name="catatan" data-print="Catatan kesehatan / permintaan khusus" maxlength="200"></textarea></div>                        </div>
+                        <div class="praterisi-actions">
+                            <button type="button" class="btn btn-ghost btn-sm" data-praterisi-reset="">Kosongkan isian</button>
+                        </div>
+                    </form>
+
+                    <form class="form-card praterisi-form" data-praterisi="persetujuan" data-title="Formulir Persetujuan Tindakan Kedokteran" data-sub="Dibaca bersama pasien dan keluarga sebelum tindakan." data-statement="Saya telah menerima penjelasan mengenai kondisi saya, tujuan dan prosedur tindakan, risiko serta komplikasi yang mungkin terjadi, dan alternatif tindakan. Saya memberikan persetujuan untuk dilakukan tindakan tersebut di atas dengan sadar dan tanpa paksaan." hidden>
+                        <div class="praterisi-fields">
+                            <div class="field"><label for="persetujuan-nama">Nama pasien <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-nama" name="nama" data-print="Nama pasien" required autocomplete="name" maxlength="80" type="text"></div>                            <div class="field"><label for="persetujuan-ttl">Tanggal lahir <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-ttl" name="ttl" data-print="Tanggal lahir" required type="date" data-date=""></div>                            <div class="field"><label for="persetujuan-no_rm">No. rekam medis (bila ada)</label><input id="persetujuan-no_rm" name="no_rm" data-print="No. rekam medis" maxlength="30" type="text"></div>                            <div class="field field-wide"><label for="persetujuan-alamat">Alamat <span class="req" aria-hidden="true">*</span></label><textarea rows="3" id="persetujuan-alamat" name="alamat" data-print="Alamat" required autocomplete="street-address" maxlength="200"></textarea></div>                            <div class="field"><label for="persetujuan-telepon">No. WhatsApp <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-telepon" name="telepon" data-print="No. WhatsApp" required autocomplete="tel" inputmode="tel" maxlength="20" type="tel"></div>                            <div class="field"><label for="persetujuan-wali">Nama wali / penanggung jawab</label><input id="persetujuan-wali" name="wali" data-print="Nama wali / penanggung jawab" maxlength="80" type="text"></div>                            <div class="field"><label for="persetujuan-hubungan">Hubungan dengan pasien</label><select id="persetujuan-hubungan" name="hubungan" data-print="Hubungan dengan pasien"><option value="">Pilih…</option><option value="Suami / Istri">Suami / Istri</option><option value="Orang tua">Orang tua</option><option value="Anak">Anak</option><option value="Saudara">Saudara</option><option value="Lainnya">Lainnya</option></select></div>                            <div class="field"><label for="persetujuan-tindakan">Tindakan yang akan dilakukan <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-tindakan" name="tindakan" data-print="Tindakan yang akan dilakukan" required maxlength="120" type="text"></div>                            <div class="field"><label for="persetujuan-dokter">Dokter penanggung jawab <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-dokter" name="dokter" data-print="Dokter penanggung jawab" required maxlength="80" type="text"></div>                            <div class="field"><label for="persetujuan-tanggal">Tanggal tindakan <span class="req" aria-hidden="true">*</span></label><input id="persetujuan-tanggal" name="tanggal" data-print="Tanggal tindakan" required type="date" data-date=""></div>                            <div class="field field-wide field-check"><label class="check-inline"><input type="checkbox" id="persetujuan-paham" name="paham" data-check-print="Penjelasan tindakan, risiko, dan alternatif sudah diterima"> <span>Penjelasan tindakan, risiko, dan alternatif sudah saya terima.</span></label></div>                            <div class="field field-wide field-check"><label class="check-inline"><input type="checkbox" id="persetujuan-tanya" name="tanya" data-check-print="Sudah diberi kesempatan bertanya dan mendapat jawaban"> <span>Saya diberi kesempatan bertanya dan sudah mendapat jawaban.</span></label></div>                            <div class="field field-wide field-check"><label class="check-inline"><input type="checkbox" id="persetujuan-setuju" name="setuju" data-check-print="Menyetujui tindakan dilakukan" required> <span>Saya menyetujui tindakan tersebut dilakukan.</span></label></div>                        </div>
+                        <div class="praterisi-actions">
+                            <button type="button" class="btn btn-ghost btn-sm" data-praterisi-reset="">Kosongkan isian</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="form-preview">
+                    <div class="form-preview-bar">
+                        <p class="kicker">PRATINJAU CETAK</p>
+                        <div class="about-actions">
+                            <button type="button" class="btn btn-gold btn-sm" data-praterisi-print="">Cetak / Simpan PDF</button>
+                            <span class="muted small" id="praterisiStatus" aria-live="polite"></span>
+                        </div>
+                    </div>
+
+                    <article class="form-sheet" id="formSheet">
+                        <header class="sheet-head">
+                            <picture><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/logo-rsau-84-84.avif 84w" type="image/avif"><source sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/logo-rsau-84-84.webp 84w" type="image/webp"><img sizes="(max-width: 700px) 92vw, (max-width: 1100px) 46vw, 420px" srcset="/assets/img/opt/logo-rsau-84-84.webp 84w" decoding="async" loading="lazy" src="/assets/img/opt/logo-rsau-84-84.webp" width="84" height="84" alt="" class="sheet-logo"></picture>
+                            <div class="sheet-org">
+                                <p class="sheet-kicker">TNI ANGKATAN UDARA</p>
+                                <p class="sheet-name">RSAU Prof. dr. Abdulrachman Saleh</p>
+                                <p class="sheet-addr">Wisma Aldiron, Jl. Dirgantara Raya, Pancoran, Jakarta Selatan 12770</p>
+                                <p class="sheet-addr">WhatsApp +62 852-8627-4337</p>
+                            </div>
+                        </header>
+                        <hr class="sheet-rule">
+                        <h2 class="sheet-title" id="sheetTitle">Formulir</h2>
+                        <p class="sheet-sub" id="sheetSub"></p>
+                        <table class="sheet-table">
+                            <tbody id="sheetRows"></tbody>
+                        </table>
+                        <p class="sheet-statement" id="sheetStatement"></p>
+                        <ul class="sheet-checks" id="sheetChecks" hidden></ul>
+                        <div class="sheet-sign">
+                            <div>
+                                <p>Jakarta, <span id="sheetDate">…</span></p>
+                                <p class="sheet-space"></p>
+                                <p class="sheet-sign-label">Tanda tangan pasien / keluarga</p>
+                            </div>
+                            <div>
+                                <p>Petugas pendaftaran</p>
+                                <p class="sheet-space"></p>
+                                <p class="sheet-sign-label">(………………………………)</p>
+                            </div>
+                        </div>
+                        <p class="sheet-foot">Formulir praterisi dari situs resmi RSAU Prof. dr. Abdulrachman Saleh. Data diisi sendiri oleh pasien/keluarga
+                            dan wajib diverifikasi petugas loket. Formulir ini bukan surat keterangan resmi.</p>
+                    </article>
+                </div>
+            </div>
+
+            <p class="praterisi-note muted small">Isian disimpan hanya di browser ini agar tidak perlu mengetik ulang. Gunakan tombol
+                “Kosongkan isian” bila memakai komputer bersama. Kolom yang belum diisi tampil sebagai garis titik-titik.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section leaflet-section" id="leaflet" aria-labelledby="leaflet-title">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <p class="kicker">EDUKASI PASIEN DAN KELUARGA</p>
+                <h2 id="leaflet-title">Leaflet Edukasi</h2>
+                <p class="muted">Pilih topik untuk mengunduh PDF. Pindai kode QR untuk membuka daftar ini di ponsel lain.</p>
+            </div>
+        </div>
+        <div class="leaflet-layout">
+            <div>
+                <ul class="leaflet-list">
+                                        <li>
+                        <a class="card leaflet-link" href="/assets/leaflet/asi-eksklusif.pdf" download="asi-eksklusif.pdf" type="application/pdf">
+                            <strong>ASI Eksklusif</strong>
+                            <span class="muted">Unduh PDF · 2 halaman</span>
+                        </a>
+                    </li>
+                                        <li>
+                        <a class="card leaflet-link" href="/assets/leaflet/anemia.pdf" download="anemia.pdf" type="application/pdf">
+                            <strong>Anemia</strong>
+                            <span class="muted">Unduh PDF · 2 halaman</span>
+                        </a>
+                    </li>
+                                        <li>
+                        <a class="card leaflet-link" href="/assets/leaflet/preeklamsia.pdf" download="preeklamsia.pdf" type="application/pdf">
+                            <strong>Preeklamsia</strong>
+                            <span class="muted">Unduh PDF · 2 halaman</span>
+                        </a>
+                    </li>
+                                        <li>
+                        <a class="card leaflet-link" href="/assets/leaflet/kumpulan-leaflet-edukasi-rsas-2026.pdf" download="kumpulan-leaflet-edukasi-rsas-2026.pdf" type="application/pdf">
+                            <strong>Kumpulan Leaflet Edukasi RSAS 2026</strong>
+                            <span class="muted">Unduh PDF · 169 halaman</span>
+                        </a>
+                    </li>
+                                    </ul>
+                <p class="leaflet-download">
+                    <a class="btn btn-gold" href="/unduhan/leaflet-zip">Unduh semua leaflet (ZIP)</a>
+                </p>
+                <p class="leaflet-note muted">Alamat dan nomor WhatsApp di PDF berbeda dari yang tercantum di situs.
+                    Untuk informasi rumah sakit, lihat <a class="text-link-sm" href="/kontak">Kontak RSAS</a>
+                    dan <a class="text-link-sm" href="/tarif">Tarif Layanan</a>.
+                </p>
+            </div>
+            <div class="card leaflet-qr">
+                <h3>Pindai untuk membuka leaflet</h3>
+                <img decoding="async" loading="lazy" src="/assets/leaflet/qr-leaflet-rsas.png?v=1793791656" width="184" height="184" alt="Kode QR untuk membuka daftar Leaflet Edukasi RSAS">
+                <a class="btn btn-ghost" href="/assets/leaflet/qr-leaflet-rsas.png?v=1793791656" download="qr-leaflet-rsas.png">Unduh kode QR</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="section">
+    <div class="container">
+                <div class="card-grid">
+                        <article class="service-card reveal" style="--d:0s">
+                <div class="service-ico">📄</div>
+                <h3>Formulir Pendaftaran Pasien Baru</h3>
+                <p>Isi data diri sebelum datang untuk mempercepat proses di loket.</p>                <div class="doc-actions">
+                                        <a class="text-link-sm" href="/daftar">/daftar →</a>
+                                                            <a class="text-link-sm" href="/docs/formulir-pendaftaran-pasien.pdf" download="">Unduh PDF ⤓</a>
+                                    </div>
+            </article>
+                        <article class="service-card reveal" style="--d:0.07s">
+                <div class="service-ico">📄</div>
+                <h3>Formulir Pengaduan Pasien</h3>
+                <p>Penyampaian keluhan, saran, dan apresiasi pelayanan.</p>                <div class="doc-actions">
+                                        <a class="text-link-sm" href="/pengaduan">/pengaduan →</a>
+                                                            <a class="text-link-sm" href="/docs/formulir-pengaduan-pasien.pdf" download="">Unduh PDF ⤓</a>
+                                    </div>
+            </article>
+                        <article class="service-card reveal" style="--d:0.14s">
+                <div class="service-ico">📄</div>
+                <h3>Informasi Tarif Layanan</h3>
+                <p>Daftar tarif indikatif layanan rawat jalan dan penunjang.</p>                <div class="doc-actions">
+                                        <a class="text-link-sm" href="/tarif">/tarif →</a>
+                                                            <a class="text-link-sm" href="/docs/informasi-tarif-layanan.pdf" download="">Unduh PDF ⤓</a>
+                                    </div>
+            </article>
+                        
+                    </div>
+            </div>
+</section></main><div class="site-shell"><footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand">
+                <span class="brand-logo" aria-hidden="true">
+                    <img src="/assets/img/logo-rsau-64.png?v=1790378871" alt="" width="40" height="40" loading="lazy">
+                </span>
+                <span class="brand-text">
+                    <span class="brand-kicker" data-i18n="footer:brand-tag">TNI ANGKATAN UDARA</span>
+                    <span class="brand-name" data-i18n="footer:brand-name">RSAU Prof. dr. Abdulrachman Saleh</span>
+                </span>
+            </div>
+            <p data-i18n="footer:brand-desc">Rumah sakit TNI AU di Pancoran, Jakarta Selatan — layanan kesehatan bermutu bagi prajurit, keluarga, dan masyarakat umum.</p>
+            <p class="footer-note" data-i18n="footer:brand-desc" style="font-size:.8rem!important;opacity:.8">Sebagian layanan bersifat indikatif dan mengikuti kesiapan operasional serta ketentuan perizinan.</p>
+
+            <form class="footer-newsletter" method="post" action="/newsletter">
+                                <label class="kicker" for="footerEmail" data-i18n="footer:newsletter-label">NEWSLETTER</label>
+                <p data-i18n="footer:newsletter-desc">Info kesehatan & jadwal terbaru langsung ke email.</p>
+                <div class="newsletter-row">
+                    <input type="email" id="footerEmail" name="email" placeholder="email@anda.com" required maxlength="120" data-i18n="footer:email-placeholder">
+                    <button type="submit" class="btn btn-gold" aria-label="footer:newsletter-label" data-i18n="footer:subscribe">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
+                        Berlangganan newsletter
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <nav class="footer-col" aria-label="footer:nav">
+            <p class="kicker" data-i18n="footer:nav">NAVIGASI</p>
+            <a href="/profil" data-i18n="nav:profil">Profil</a>
+            <a href="/layanan" data-i18n="nav:layanan">Layanan</a>
+        <a href="/status-layanan" data-i18n="nav:status">Status Layanan</a>
+            <a href="/dokter" data-i18n="nav:dokter">Direktori Dokter</a>
+            <a href="/jadwal-dokter" data-i18n="nav:jadwal">Jadwal Praktik</a>
+            <a href="/tarif" data-i18n="nav:tarif">Tarif</a>
+            <a href="/estimasi-biaya" data-i18n="nav:estimasi">Estimasi Biaya</a>
+            <a href="/daftar" data-i18n="nav:daftar">Pendaftaran Online</a>
+            <a href="/tiket" data-i18n="nav:tiket">Cek Tiket Antrean</a>
+            <a href="/reschedule" data-i18n="nav:reschedule">Reschedule Kunjungan</a>
+            <a href="/riwayat" data-i18n="nav:riwayat">Riwayat Kunjungan</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="footer:info">
+            <p class="kicker" data-i18n="footer:info">INFORMASI</p>
+            <a href="/berita" data-i18n="nav:berita">Berita & Pengumuman</a>
+            <a href="/galeri" data-i18n="nav:galeri">Galeri</a>
+            <a href="/mutu/informasi" data-i18n="nav:mutu">Mutu & Keselamatan Pasien</a>
+            <a href="/karier" data-i18n="nav:karier">Karier</a>
+            <a href="/unduhan#leaflet" data-i18n="nav:unduhan">Leaflet Edukasi</a>
+            <a href="/unduhan" data-i18n="nav:unduhan">Unduhan</a>
+            <a href="/kontak" data-i18n="nav:kontak">Kontak & Lokasi</a>
+            <a href="/pengaduan" data-i18n="nav:pengaduan">Pengaduan & Saran</a>
+            <a href="/newsletter/berhenti" data-i18n="nav:pengaduan">Berhenti Berlangganan</a>
+        </nav>
+    </div>
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <p data-i18n="footer:copyright">© 2026 RSAU Prof. dr. Abdulrachman Saleh. Hak cipta dilindungi.</p>
+            <p><span data-i18n="footer:lokasi">Pancoran, Jakarta Selatan</span></p>
+                    </div>
+    </div>
+</footer></div></div>
+  </body>
+</html>

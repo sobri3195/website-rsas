@@ -1,0 +1,12 @@
+PAKET WEBSITE RSAU — SHARED HOSTING
+
+1. Pastikan PHP dan mod_rewrite aktif pada server.
+2. Unggah ISI folder ini (termasuk index.php dan .htaccess), bukan folder pembungkusnya, ke document root.
+3. Buka situs dengan HTTPS.
+
+Backend: formulir, login, dan data pegawai memakai Neon. URL endpoint dibenamkan saat build; shared hosting hanya menyajikan frontend. Pastikan VITE_NEON_URL dan, bila perlu, VITE_NEON_AUTH_URL sudah diatur pada .env sebelum membuat ulang paket.
+
+Domain kanonis saat paket ini dibuat: https://rsau-abdulrachman.id
+Untuk memakai subdomain sebagai domain kanonis dan sitemap, atur SITE_URL sebelum menjalankan npm run package:shared-hosting, lalu unggah paket hasil baru.
+
+Dibuat oleh scripts/package-shared-hosting.mjs. Jangan mengunggah .env atau berkas sumber proyek.
